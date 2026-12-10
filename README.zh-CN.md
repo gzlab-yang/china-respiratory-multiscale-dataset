@@ -39,15 +39,15 @@ checksums.sha256             文件校验值
 | 项目 | 覆盖 |
 | --- | --- |
 | 日期索引 | 2020-01-03 至 2022-12-31，每城 1,094 天 |
-| 新冠累计 / 新增病例 | 2020-02-03 至 2022-12-14 |
+| 新冠累计病例 | 2020-02-03 至 2022-12-14 |
+| 新冠每日新增 | 2020-02-04 至 2022-12-14 |
 | 迁徙（迁入 / 迁出） | 2020-01-03 至 2022-12-31；2020 年每城缺 175 天 |
 | 气象（27 项） | 2020-01-03 至 2022-12-31，完整 |
 | 空气质量（6 项） | 2020-01-03 至 2022-12-31；总体缺失 2.11%，分城市覆盖不均 |
 | 人口 | 2020 年七普固定基线 |
 | GDP | 省级年表，独立于 53 列城市日表 |
 
-空单元格表示缺失，0 表示有效观测。病例、迁徙、空气质量和人口的覆盖与
-核验情况有已知限制，详见 `KNOWN_LIMITATIONS.md`。
+空单元格表示缺失，0 表示有效观测。字段定义与覆盖见 `DATA_DICTIONARY.md`。
 
 ## 使用
 
@@ -56,14 +56,14 @@ import pandas as pd
 from pathlib import Path
 
 files = sorted(Path("data/303_city_daily").glob("*.xlsx"))
-df = pd.concat([pd.read_excel(f, sheet_name="建模数据") for f in files], ignore_index=True)
+df = pd.concat([pd.read_excel(f, sheet_name="建模数据", dtype={"行政区划代码": str}) for f in files], ignore_index=True)
 df["dataDate"] = pd.to_datetime(df["dataDate"])
 print(df.shape)  # (331482, 53)
 ```
 
 XLSX 末尾可能有少量空行，按 `dataDate` 是否为空过滤即可。人口列是 2020 年
 固定基线，不是逐日人口；迁徙是百度迁徙相对指数，不是人数。城市级分析前
-请检查各研究单元的实际覆盖，详见 `KNOWN_LIMITATIONS.md`。
+请检查各研究单元的实际覆盖，字段定义见 `DATA_DICTIONARY.md`。
 
 ## 来源
 

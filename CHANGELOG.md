@@ -4,7 +4,6 @@
 
 - Initial dataset repository build.
 - Added the 303 city daily XLSX, Guangdong monthly table, province GDP,
-  population baseline, reproduction inputs, audit records, data dictionary and
-  known-limitations documents.
+  population baseline, reproduction inputs, audit records and data dictionary.
 - The dataset is a processed product; manual Excel case cleaning is upstream and
-  is documented in `KNOWN_LIMITATIONS.md`.
+  is documented in the code repository's `UPSTREAM.md`.

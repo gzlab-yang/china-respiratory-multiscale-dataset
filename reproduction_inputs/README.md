@@ -13,4 +13,4 @@ These are the program inputs used by the companion code repository:
 Important: these are **not** DXY raw data. `cases_snapshot` was produced by manual
 Excel cleaning from DXY records; there is no code for that step. The code
 reproduces the 303 XLSX from these files (product-level), not the full chain.
-See `../KNOWN_LIMITATIONS.md` and the code repository's `UPSTREAM.md`.
+See `../DATA_DICTIONARY.md` and the code repository's `UPSTREAM.md`.

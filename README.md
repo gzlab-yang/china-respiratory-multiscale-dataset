@@ -42,16 +42,16 @@ rules.
 | Item | Coverage |
 | --- | --- |
 | Date index | 2020-01-03 to 2022-12-31, 1,094 days per unit |
-| COVID-19 cumulative / new cases | 2020-02-03 to 2022-12-14 |
+| COVID-19 cumulative cases | 2020-02-03 to 2022-12-14 |
+| COVID-19 daily new cases | 2020-02-04 to 2022-12-14 |
 | Migration (in / out) | 2020-01-03 to 2022-12-31; 175 days missing per unit in 2020 |
 | Weather (27 variables) | 2020-01-03 to 2022-12-31, complete |
 | Air quality (6 pollutants) | 2020-01-03 to 2022-12-31; 2.11% overall missing, with uneven per-city coverage |
 | Population | 2020 census baseline, constant within unit |
 | GDP | province-year table, separate from the 53 city-day columns |
 
-Empty cells are missing; zero is a valid observed value. Case, migration, air
-quality and population fields have known coverage and verification caveats;
-these are documented in `KNOWN_LIMITATIONS.md`.
+Empty cells are missing; zero is a valid observed value. See
+`DATA_DICTIONARY.md` for column definitions and coverage.
 
 ## Usage
 
@@ -60,7 +60,7 @@ import pandas as pd
 from pathlib import Path
 
 files = sorted(Path("data/303_city_daily").glob("*.xlsx"))
-df = pd.concat([pd.read_excel(f, sheet_name="建模数据") for f in files], ignore_index=True)
+df = pd.concat([pd.read_excel(f, sheet_name="建模数据", dtype={"行政区划代码": str}) for f in files], ignore_index=True)
 df["dataDate"] = pd.to_datetime(df["dataDate"])
 print(df.shape)  # (331482, 53)
 ```
@@ -69,7 +69,7 @@ XLSX files may contain a few trailing blank rows; filter on `dataDate`.
 The population column is a fixed 2020 baseline, not a daily time series.
 Migration values are Baidu Qianxi relative indices, not person counts.
 Check per-unit coverage before city-level analysis; see
-`KNOWN_LIMITATIONS.md`.
+`DATA_DICTIONARY.md`.
 
 ## Provenance
 

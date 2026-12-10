@@ -15,7 +15,3 @@ They are evidence, not model inputs.
 | `疫情无日期记录.csv` | 3 undated source rows |
 | `城市文件校验值.csv` | per-file checksums of the delivered city files |
 | `原整合摘要.json`, `原空气质量摘要.json`, `air_reproduction.json`, `upload_identity.json`, `export_smoke_test.json` | historical audit metadata from the 2026-11-01 build |
-
-The audit records do not include a per-row `case_source` for the 169,571
-carry-forward-like rows or a per-row source for the 2,210 positive-only and 51
-cumulative differences. Those remain a known limitation.

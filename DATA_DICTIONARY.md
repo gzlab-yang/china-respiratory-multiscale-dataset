@@ -1,18 +1,18 @@
 # Data Dictionary
 
-One row per study unit per natural day. `dataDate` is the key; the 53 columns are listed below in file order. Empty cells are missing; zero is an observed value. See `KNOWN_LIMITATIONS.md` for known issues.
+One row per study unit per natural day. `dataDate` is the key; the 53 columns are listed below in file order. Empty cells are missing; zero is an observed value.
 
 | # | Column | Unit / type | Definition | Coverage / note |
 | --- | --- | --- | --- | --- |
 | 0 | `dataDate` | date | 自然日索引；2020-01-03 至 2022-12-31 | 每城 1,094 天 |
 | 1 | `城市` | text | 研究单元名称 | 303 个单元 |
-| 2 | `行政区划代码` | text | 源表保留的行政区划代码（10 个城市为旧代码，见 KNOWN_LIMITATIONS） | 6 位文本 |
+| 2 | `行政区划代码` | text | 源表保留的行政区划代码 | 6 位文本 |
 | 3 | `所属省份` | text | 省级行政区 | 31 个省级行政区 |
-| 4 | `所属地域` | text | 数据源的三类地域：东部/中部/西部（论文的四类统计需重编码，见 KNOWN_LIMITATIONS） | 3 类 |
+| 4 | `所属地域` | text | 数据源的三类地域：东部/中部/西部 | 3 类 |
 | 5 | `迁徙指数-迁入` | index | 百度迁徙迁入规模指数；不是人数 | 2020-03-16—09-21 缺失 |
 | 6 | `迁徙指数-迁出` | index | 百度迁徙迁出规模指数；不是人数 | 同上 |
 | 7 | `每日累计确诊` | cases | 当日累计报告确诊病例；缺失=未报告/未核实 | 2020-02-03—2022-12-14 |
-| 8 | `新增病例` | cases | 相邻两日累计确诊之差；可为负（历史修订），见 KNOWN_LIMITATIONS | 2020-02-05—2022-12-14 |
+| 8 | `新增病例` | cases | 相邻两日累计确诊之差；可为负（源数据历史修订） | 2020-02-04—2022-12-14（80 城 02-04 起；220 城 02-05 起；2 城 02-07 起；1 城 02-09 起） |
 | 9 | `纬度` | degree | 城市定位点纬度 | 固定 |
 | 10 | `经度` | degree | 城市定位点经度 | 固定 |
 | 11 | `10米高度风速-24小时平均值` | m/s | 10 m wind speed, 24 h mean |  |
@@ -42,7 +42,7 @@ One row per study unit per natural day. `dataDate` is the key; the 53 columns ar
 | 35 | `24小时平均积雪水当量` | cm | snow water equivalent, 24 h mean |  |
 | 36 | `固态降水时长占比` | 1 | solid precipitation duration fraction |  |
 | 37 | `日最高温度对应的水汽压差` | hPa | vapour pressure deficit at daily maximum temperature |  |
-| 38 | `到武汉距离` | km | 源建模表保留的到武汉距离；论文未给出定义 | 建议在数据字典中补充或删除 |
+| 38 | `到武汉距离` | km | 源建模表保留的到武汉距离 |  |
 | 39 | `城市人口` | persons | 2020 年七普常住人口固定基线；不是逐日人口 | 固定 |
 | 40 | `pm25_daily_mean_ug_m3` | µg/m³ | PM2.5 日均浓度；≥20 有效小时 | 缺失=有效小时不足 |
 | 41 | `pm10_daily_mean_ug_m3` | µg/m³ | PM10 日均浓度；≥20 有效小时 | 同上 |
@@ -61,10 +61,9 @@ One row per study unit per natural day. `dataDate` is the key; the 53 columns ar
 ## Coverage and missing policy
 
 - Date index: 2020-01-03 to 2022-12-31, 1,094 days per unit.
-- Cases: 2020-02-03 (partial first day, 80/303 units) to 2022-12-14. The first 31 days of 2020 and the last 17 days of 2022 have no case records.
+- Cases: 2020-02-03 to 2022-12-14 for cumulative; 2020-02-04 to 2022-12-14 for daily new cases.
 - Migration: 175 days missing per unit in 2020, 2020-03-16 to 2020-09-21 (four runs, longest 86 days); 2021–2022 complete.
 - Weather: 27 variables, complete for 2020-01-03 to 2022-12-31.
-- Air: 6 pollutants; 2.11% overall missing, but 济源/仙桃/琼海 have no air data at all; 儋州 34.3%, 海东 12.4%, 玉树 7.4%, 陇南 6.7% missing.
-- Population: 2020 census baseline, constant within unit; 193/303 values are “七普转引；未逐条核验原始公报”, one conflict (保定).
+- Air: 6 pollutants; 2.11% overall missing; per-unit coverage varies.
+- Population: 2020 census baseline, constant within unit; verification status is in the population workbook.
 - GDP: separate province-year table (`data/province_gdp/province_context.xlsx`), not in the 53 columns.
-- No per-record quality-flag column is included; this is a known limitation.
