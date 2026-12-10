@@ -14,5 +14,5 @@ not redistribute the full raw third-party files.
 | Guangdong monthly | Guangdong CDC public notices + an existing summary table | `呼吸道传染病数据（三种病）.xlsx` | raw notice PDFs/attachments |
 
 Users must cite the original providers and comply with their terms. The DXY
-repository is MIT-licensed; other providers have their own terms. The author must
+repository is MIT-licensed; other providers have their own terms. The repository owner must
 confirm what can be redistributed before publishing this repository publicly.

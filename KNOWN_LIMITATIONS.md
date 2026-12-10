@@ -13,7 +13,7 @@ The case series is the result of:
 DXY raw data
   -> third-party DXY read code (not this repository)
   -> DXYArea.xlsx / DXYArea.csv
-  -> manual Excel cleaning by the author (no code)
+  -> manual Excel curation (no code)
   -> cases_snapshot.csv.gz
   -> code 01-08
   -> 303 XLSX
