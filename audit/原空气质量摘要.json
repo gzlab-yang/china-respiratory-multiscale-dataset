@@ -1,0 +1,70 @@
+{
+  "cities": 303,
+  "days": 1096,
+  "daily_rows": 332088,
+  "fields": [
+    "city_no",
+    "city_name",
+    "date",
+    "pm25_daily_mean_ug_m3",
+    "pm10_daily_mean_ug_m3",
+    "so2_daily_mean_ug_m3",
+    "no2_daily_mean_ug_m3",
+    "co_daily_mean_mg_m3",
+    "o3_daily_max_8h_ug_m3",
+    "pm25_valid_hours",
+    "pm10_valid_hours",
+    "so2_valid_hours",
+    "no2_valid_hours",
+    "co_valid_hours",
+    "o3_valid_hours",
+    "o3_valid_8h_windows"
+  ],
+  "missing": {
+    "PM2.5": 7225,
+    "PM10": 6932,
+    "SO2": 6792,
+    "NO2": 6813,
+    "CO": 6884,
+    "O3": 7389
+  },
+  "no_air_column": [
+    "济源",
+    "仙桃",
+    "琼海"
+  ],
+  "partial_columns": [
+    [
+      "儋州",
+      730
+    ]
+  ],
+  "raw_dates": 1096,
+  "negative_hourly_values": 0,
+  "duplicate_rows_removed": 0,
+  "independent_calculations": 234,
+  "source_archives": [
+    [
+      "城市_20200101-20201231.zip",
+      366,
+      "e786e63a04f744e18344cb578f55ee49fece81e6350e761d5e845f21d7924dcc"
+    ],
+    [
+      "城市_20210101-20211231.zip",
+      365,
+      "8b599450892d3e399301991b4965ffb2dd4af4116ce2d832bb067989bab694de"
+    ],
+    [
+      "城市_20220101-20221231.zip",
+      365,
+      "c415a18c2cca9902d45cb7ff28feb101d4e623a6ff59d7d278477f168590109d"
+    ]
+  ],
+  "ignored_resource_files": [
+    [
+      "城市_20220101-20221231.zip",
+      "._china_cities_20220108.csv",
+      "macOS资源文件，不是观测数据"
+    ]
+  ]
+}

@@ -1,0 +1,1517 @@
+[
+  {
+    "file": "006_唐山.xlsx",
+    "uploaded_sha256": "6edc8f20f857bc1c86e502a04d04a532ae0629b5d6a82a66035b6e3c8ebae8e5",
+    "historical_sha256": "6edc8f20f857bc1c86e502a04d04a532ae0629b5d6a82a66035b6e3c8ebae8e5"
+  },
+  {
+    "file": "027_丹东.xlsx",
+    "uploaded_sha256": "9e246585436358bb0e3746c04bea4bbd1361ee570840886cfe6d655e79633499",
+    "historical_sha256": "9e246585436358bb0e3746c04bea4bbd1361ee570840886cfe6d655e79633499"
+  },
+  {
+    "file": "294_中卫.xlsx",
+    "uploaded_sha256": "14db1fdf9ccb436ebaa20f0e9d64e6fb254dd4c4d3e722e2af2b5ab3c04794c0",
+    "historical_sha256": "14db1fdf9ccb436ebaa20f0e9d64e6fb254dd4c4d3e722e2af2b5ab3c04794c0"
+  },
+  {
+    "file": "253_天水.xlsx",
+    "uploaded_sha256": "7645f60eb1e99883c98cdad43348df7f2645f7253ff29f9da47d91e9092b46ea",
+    "historical_sha256": "7645f60eb1e99883c98cdad43348df7f2645f7253ff29f9da47d91e9092b46ea"
+  },
+  {
+    "file": "212_德阳.xlsx",
+    "uploaded_sha256": "e65e79edac77d0349ee3140939f39717a482e64da446a29ad5f85ace06f431cc",
+    "historical_sha256": "e65e79edac77d0349ee3140939f39717a482e64da446a29ad5f85ace06f431cc"
+  },
+  {
+    "file": "118_萍乡.xlsx",
+    "uploaded_sha256": "fa23594ccc407f50088e0dc9f7e87611cf2b24643b29da5c995518e019965f7f",
+    "historical_sha256": "fa23594ccc407f50088e0dc9f7e87611cf2b24643b29da5c995518e019965f7f"
+  },
+  {
+    "file": "271_赤峰.xlsx",
+    "uploaded_sha256": "f001df444632bbf24c676cf1a81e9886c0a5687b4df8786c13ce0a41958a69c1",
+    "historical_sha256": "f001df444632bbf24c676cf1a81e9886c0a5687b4df8786c13ce0a41958a69c1"
+  },
+  {
+    "file": "188_汕头.xlsx",
+    "uploaded_sha256": "2821bc9e63718e72d625e302ec5ca60bd97821f0766e4906a4515310b9a1e782",
+    "historical_sha256": "2821bc9e63718e72d625e302ec5ca60bd97821f0766e4906a4515310b9a1e782"
+  },
+  {
+    "file": "051_佳木斯.xlsx",
+    "uploaded_sha256": "e4c75a97dcf17abee436251407317a3f445e7f43f35668017d24a5a618d5e624",
+    "historical_sha256": "e4c75a97dcf17abee436251407317a3f445e7f43f35668017d24a5a618d5e624"
+  },
+  {
+    "file": "011_石家庄.xlsx",
+    "uploaded_sha256": "7502b91b9b02229bb64b71173bfdaf2424a5aa4705e8224a02b01d5209a140bf",
+    "historical_sha256": "7502b91b9b02229bb64b71173bfdaf2424a5aa4705e8224a02b01d5209a140bf"
+  },
+  {
+    "file": "134_菏泽.xlsx",
+    "uploaded_sha256": "3bbc64aaf5b8390701002326318fd465b17b96c1601768af1596b8a9fa1e2294",
+    "historical_sha256": "3bbc64aaf5b8390701002326318fd465b17b96c1601768af1596b8a9fa1e2294"
+  },
+  {
+    "file": "258_武威.xlsx",
+    "uploaded_sha256": "844efd6c67ce4566c79c2ff98f9842a857d33838e99004365916acfd9a47fe22",
+    "historical_sha256": "844efd6c67ce4566c79c2ff98f9842a857d33838e99004365916acfd9a47fe22"
+  },
+  {
+    "file": "002_上海市.xlsx",
+    "uploaded_sha256": "bb425f43779638b85407999094018177a30bf9cd478aaffc8220e718cac5666d",
+    "historical_sha256": "bb425f43779638b85407999094018177a30bf9cd478aaffc8220e718cac5666d"
+  },
+  {
+    "file": "178_邵阳.xlsx",
+    "uploaded_sha256": "364294fc0fe15282d65027a1bdc6f0326bd65715545e1513a274898da91196b5",
+    "historical_sha256": "364294fc0fe15282d65027a1bdc6f0326bd65715545e1513a274898da91196b5"
+  },
+  {
+    "file": "199_阳江.xlsx",
+    "uploaded_sha256": "e5e4235a1c7a6b2bf01907258c6e6dc095c56183027227a246872134f264c086",
+    "historical_sha256": "e5e4235a1c7a6b2bf01907258c6e6dc095c56183027227a246872134f264c086"
+  },
+  {
+    "file": "062_南通.xlsx",
+    "uploaded_sha256": "d41b30fc411fe6eed80ad96c295d6004cc536564d66d1ae24e17419fa40eb68d",
+    "historical_sha256": "d41b30fc411fe6eed80ad96c295d6004cc536564d66d1ae24e17419fa40eb68d"
+  },
+  {
+    "file": "200_韶关.xlsx",
+    "uploaded_sha256": "6977b3fbdb5803ab3917d24b6a0ff7aeeb90c4f372bc41235d48645de8a60a17",
+    "historical_sha256": "6977b3fbdb5803ab3917d24b6a0ff7aeeb90c4f372bc41235d48645de8a60a17"
+  },
+  {
+    "file": "045_白山.xlsx",
+    "uploaded_sha256": "276954939ab50610ae4f868a2cbec6457564b9b5d321144bc1f16dea9c5d5004",
+    "historical_sha256": "276954939ab50610ae4f868a2cbec6457564b9b5d321144bc1f16dea9c5d5004"
+  },
+  {
+    "file": "296_固原.xlsx",
+    "uploaded_sha256": "de2326d796fede20bd5892e927e2b1c32e2af1b8c29b3be01337f946682023ff",
+    "historical_sha256": "de2326d796fede20bd5892e927e2b1c32e2af1b8c29b3be01337f946682023ff"
+  },
+  {
+    "file": "173_株洲.xlsx",
+    "uploaded_sha256": "f37c421e0166d9c7da3d548b94a4633538606187ba01e356e10101dd1aae919b",
+    "historical_sha256": "f37c421e0166d9c7da3d548b94a4633538606187ba01e356e10101dd1aae919b"
+  },
+  {
+    "file": "132_烟台.xlsx",
+    "uploaded_sha256": "dce90ea65061fc508fd8a72f04511ab9cb92f367f43432be2c9a77803a5d2b2d",
+    "historical_sha256": "dce90ea65061fc508fd8a72f04511ab9cb92f367f43432be2c9a77803a5d2b2d"
+  },
+  {
+    "file": "236_普洱.xlsx",
+    "uploaded_sha256": "5bbbf0c813f4b1897c01519098bd50a5ebda1f4b91f241ae32e7c527ca80d739",
+    "historical_sha256": "5bbbf0c813f4b1897c01519098bd50a5ebda1f4b91f241ae32e7c527ca80d739"
+  },
+  {
+    "file": "033_盘锦.xlsx",
+    "uploaded_sha256": "09e9eb8390e8c60ff906941c589b1b300739a1a1dfe7545b1b799690e770d1e7",
+    "historical_sha256": "09e9eb8390e8c60ff906941c589b1b300739a1a1dfe7545b1b799690e770d1e7"
+  },
+  {
+    "file": "086_六安.xlsx",
+    "uploaded_sha256": "23c50039a2ba69064a791fa55a0e38d5c089b2fb6ceb52458b1414df4efa8f04",
+    "historical_sha256": "23c50039a2ba69064a791fa55a0e38d5c089b2fb6ceb52458b1414df4efa8f04"
+  },
+  {
+    "file": "244_延安.xlsx",
+    "uploaded_sha256": "e62de7e46b220c45bf62475340589b99b13465370298d67adb4b91dd2cdb404a",
+    "historical_sha256": "e62de7e46b220c45bf62475340589b99b13465370298d67adb4b91dd2cdb404a"
+  },
+  {
+    "file": "170_常德.xlsx",
+    "uploaded_sha256": "9da01969e3455235c5d7e23f5941b6ea3c369287fb9ed80d858c53ffcec39561",
+    "historical_sha256": "9da01969e3455235c5d7e23f5941b6ea3c369287fb9ed80d858c53ffcec39561"
+  },
+  {
+    "file": "287_防城港.xlsx",
+    "uploaded_sha256": "69cd1960e239fe5ad4c3e7be2efd825150e28cc470be5c7e968030f38a38aa43",
+    "historical_sha256": "69cd1960e239fe5ad4c3e7be2efd825150e28cc470be5c7e968030f38a38aa43"
+  },
+  {
+    "file": "109_龙岩.xlsx",
+    "uploaded_sha256": "bbc2ce2c5e1eca71efb38edd529c0d445772d5f40e3a6db2244796678842310d",
+    "historical_sha256": "bbc2ce2c5e1eca71efb38edd529c0d445772d5f40e3a6db2244796678842310d"
+  },
+  {
+    "file": "159_恩施州.xlsx",
+    "uploaded_sha256": "c5fb284f034ad39b0bb7b08e96dd31a5f2bf932c401e41c45ef443949c2eaf3a",
+    "historical_sha256": "c5fb284f034ad39b0bb7b08e96dd31a5f2bf932c401e41c45ef443949c2eaf3a"
+  },
+  {
+    "file": "090_宿州.xlsx",
+    "uploaded_sha256": "bd8c14f562ea3dd4482166703cf2ed079649ad4155f85d974e96a275f015b5ae",
+    "historical_sha256": "bd8c14f562ea3dd4482166703cf2ed079649ad4155f85d974e96a275f015b5ae"
+  },
+  {
+    "file": "256_庆阳.xlsx",
+    "uploaded_sha256": "0f78086d3c4372ac0ad4f499c39a6b79ab624d545581f10475f8b4799387a2d5",
+    "historical_sha256": "0f78086d3c4372ac0ad4f499c39a6b79ab624d545581f10475f8b4799387a2d5"
+  },
+  {
+    "file": "017_吕梁.xlsx",
+    "uploaded_sha256": "7fcd0dca9c2d5f2190a780b57d1aeb8c011a03a945aecf01da6caaea15b90ae4",
+    "historical_sha256": "7fcd0dca9c2d5f2190a780b57d1aeb8c011a03a945aecf01da6caaea15b90ae4"
+  },
+  {
+    "file": "041_吉林.xlsx",
+    "uploaded_sha256": "c2a60d2a7ce628cf69687d9d65913ad5f3a2726446550f5dfc554bca80846084",
+    "historical_sha256": "c2a60d2a7ce628cf69687d9d65913ad5f3a2726446550f5dfc554bca80846084"
+  },
+  {
+    "file": "285_贺州.xlsx",
+    "uploaded_sha256": "3120c0e078ea62b572f8694646cfb705f915c77298f8828c7d494ceee7262b2e",
+    "historical_sha256": "3120c0e078ea62b572f8694646cfb705f915c77298f8828c7d494ceee7262b2e"
+  },
+  {
+    "file": "047_通化.xlsx",
+    "uploaded_sha256": "b8a6e149baa15fe113ab6d1f2a9291d7e8efc495f24f49c08b8ca468134351f2",
+    "historical_sha256": "b8a6e149baa15fe113ab6d1f2a9291d7e8efc495f24f49c08b8ca468134351f2"
+  },
+  {
+    "file": "105_泉州.xlsx",
+    "uploaded_sha256": "d21bc8dc1a49e9cc29b99af8c09047096a301dcbce0452be9ff33567e7ac695c",
+    "historical_sha256": "d21bc8dc1a49e9cc29b99af8c09047096a301dcbce0452be9ff33567e7ac695c"
+  },
+  {
+    "file": "096_蚌埠.xlsx",
+    "uploaded_sha256": "a57930f7c31cf1ff759724883bd53f1ad7245576fd64baf17268d56b3f5a341a",
+    "historical_sha256": "a57930f7c31cf1ff759724883bd53f1ad7245576fd64baf17268d56b3f5a341a"
+  },
+  {
+    "file": "177_衡阳.xlsx",
+    "uploaded_sha256": "24ef6ba3e7769f9100eb967060011a3249394a598750d5f44b03d34f23e05544",
+    "historical_sha256": "24ef6ba3e7769f9100eb967060011a3249394a598750d5f44b03d34f23e05544"
+  },
+  {
+    "file": "122_威海.xlsx",
+    "uploaded_sha256": "e011390a9b5f013fbc54fb74f8ee3d8256db66610084155bd6c91bd3e0249738",
+    "historical_sha256": "e011390a9b5f013fbc54fb74f8ee3d8256db66610084155bd6c91bd3e0249738"
+  },
+  {
+    "file": "272_通辽.xlsx",
+    "uploaded_sha256": "461e2397cddf08a6f4d6a6ef0da6030bbb5a7cdeae2d90d851b990ce7e443847",
+    "historical_sha256": "461e2397cddf08a6f4d6a6ef0da6030bbb5a7cdeae2d90d851b990ce7e443847"
+  },
+  {
+    "file": "075_台州.xlsx",
+    "uploaded_sha256": "089213d0e355c440834214a434adc0329cfd7d36f458b99e9d1ada4432663e8e",
+    "historical_sha256": "089213d0e355c440834214a434adc0329cfd7d36f458b99e9d1ada4432663e8e"
+  },
+  {
+    "file": "238_楚雄州.xlsx",
+    "uploaded_sha256": "60500aad00967b8cefccacdde20302330326de1bccdc994dab116d720a4025bd",
+    "historical_sha256": "60500aad00967b8cefccacdde20302330326de1bccdc994dab116d720a4025bd"
+  },
+  {
+    "file": "226_贵阳.xlsx",
+    "uploaded_sha256": "066a509b844bbeff13627fccca0711eef930a36171ff6cb9e249546ce0d31891",
+    "historical_sha256": "066a509b844bbeff13627fccca0711eef930a36171ff6cb9e249546ce0d31891"
+  },
+  {
+    "file": "298_银川.xlsx",
+    "uploaded_sha256": "1366ee6166b060e72b32fe013ba7112d5d2dd4c1f8e4b826ddd08692468c206b",
+    "historical_sha256": "1366ee6166b060e72b32fe013ba7112d5d2dd4c1f8e4b826ddd08692468c206b"
+  },
+  {
+    "file": "280_梧州.xlsx",
+    "uploaded_sha256": "89a8f776128f573c9e3373e78b0f773b56bcbc6904456c28aa28ccc1dc4c3e5c",
+    "historical_sha256": "89a8f776128f573c9e3373e78b0f773b56bcbc6904456c28aa28ccc1dc4c3e5c"
+  },
+  {
+    "file": "149_焦作.xlsx",
+    "uploaded_sha256": "94d93cda58191eba5ac8d0acad8de134a3c062f4da99ef8a8e22be09e4d8385f",
+    "historical_sha256": "94d93cda58191eba5ac8d0acad8de134a3c062f4da99ef8a8e22be09e4d8385f"
+  },
+  {
+    "file": "034_营口.xlsx",
+    "uploaded_sha256": "1bbd9328cbad920c781890a24d3032e781be847b2ac7278fde4e712ea734dc92",
+    "historical_sha256": "1bbd9328cbad920c781890a24d3032e781be847b2ac7278fde4e712ea734dc92"
+  },
+  {
+    "file": "077_宁波.xlsx",
+    "uploaded_sha256": "20c39f6b45d1e0523f53f6638d0eb73b90660ea4a1aedec6497ddf06b0ec0d72",
+    "historical_sha256": "20c39f6b45d1e0523f53f6638d0eb73b90660ea4a1aedec6497ddf06b0ec0d72"
+  },
+  {
+    "file": "215_泸州.xlsx",
+    "uploaded_sha256": "88bf96149d8cbc335b7d0ebd67ca6efaf10efcd3f601a56a68172812f773411c",
+    "historical_sha256": "88bf96149d8cbc335b7d0ebd67ca6efaf10efcd3f601a56a68172812f773411c"
+  },
+  {
+    "file": "259_白银.xlsx",
+    "uploaded_sha256": "b45d2b54b4140f602cf1c6c57d473b6cd976bd55f4250e04d68b5bf226f68b92",
+    "historical_sha256": "b45d2b54b4140f602cf1c6c57d473b6cd976bd55f4250e04d68b5bf226f68b92"
+  },
+  {
+    "file": "160_武汉.xlsx",
+    "uploaded_sha256": "77242b70f8128142f0bb5ddc6eb4c8aaad6a763dd19e06d8fbff9ac11d63d4da",
+    "historical_sha256": "77242b70f8128142f0bb5ddc6eb4c8aaad6a763dd19e06d8fbff9ac11d63d4da"
+  },
+  {
+    "file": "145_洛阳.xlsx",
+    "uploaded_sha256": "c4e11d3cbce480d1de93691d2239782fc5f5c71ccadb567591529b41bd939dd7",
+    "historical_sha256": "c4e11d3cbce480d1de93691d2239782fc5f5c71ccadb567591529b41bd939dd7"
+  },
+  {
+    "file": "111_九江.xlsx",
+    "uploaded_sha256": "d99ef9311634029c1e368f5dc12cb88c12e9a1727fa23198844308be90680a9d",
+    "historical_sha256": "d99ef9311634029c1e368f5dc12cb88c12e9a1727fa23198844308be90680a9d"
+  },
+  {
+    "file": "190_江门.xlsx",
+    "uploaded_sha256": "29fc22e69f09b956419692d40f52958d3b9cdd99739f258350c05c927d836229",
+    "historical_sha256": "29fc22e69f09b956419692d40f52958d3b9cdd99739f258350c05c927d836229"
+  },
+  {
+    "file": "107_福州.xlsx",
+    "uploaded_sha256": "3606997ad052f94886c88cb88b24d65a0aedf8e276223b94ce9293786d15c9a6",
+    "historical_sha256": "3606997ad052f94886c88cb88b24d65a0aedf8e276223b94ce9293786d15c9a6"
+  },
+  {
+    "file": "225_毕节.xlsx",
+    "uploaded_sha256": "50105bb61ceed2ca7766e2cf83ec2420aaef7ecf711b1bf5c8d6ddec171f128d",
+    "historical_sha256": "50105bb61ceed2ca7766e2cf83ec2420aaef7ecf711b1bf5c8d6ddec171f128d"
+  },
+  {
+    "file": "275_南宁.xlsx",
+    "uploaded_sha256": "7df61525e45a8634bd96e7e076af790b63606604f43ea0b7ab002f4f584c2820",
+    "historical_sha256": "7df61525e45a8634bd96e7e076af790b63606604f43ea0b7ab002f4f584c2820"
+  },
+  {
+    "file": "217_绵阳.xlsx",
+    "uploaded_sha256": "79fd606d632b46f42030ff883bfb9eed2dc75736da9e099ca1fa64896076d090",
+    "historical_sha256": "79fd606d632b46f42030ff883bfb9eed2dc75736da9e099ca1fa64896076d090"
+  },
+  {
+    "file": "143_开封.xlsx",
+    "uploaded_sha256": "746eae22ec2512536e3065b25ec06f48b6988102fdbd6f7fa5924fb7c13f0636",
+    "historical_sha256": "746eae22ec2512536e3065b25ec06f48b6988102fdbd6f7fa5924fb7c13f0636"
+  },
+  {
+    "file": "158_宜昌.xlsx",
+    "uploaded_sha256": "ef52c6d73f4b45732c31d9d05f9678076837473eb8c0b6e0097f87911c5bf23f",
+    "historical_sha256": "ef52c6d73f4b45732c31d9d05f9678076837473eb8c0b6e0097f87911c5bf23f"
+  },
+  {
+    "file": "250_临夏.xlsx",
+    "uploaded_sha256": "9472ff6eb0366ca68709b32282168a94c0ac1df54ddbf43c87ad24ecf46863d5",
+    "historical_sha256": "9472ff6eb0366ca68709b32282168a94c0ac1df54ddbf43c87ad24ecf46863d5"
+  },
+  {
+    "file": "128_济宁.xlsx",
+    "uploaded_sha256": "cd7bd6268303493912a05bf17258e7d4f2ef0b2cbc243ac0f7a1f80b45faf173",
+    "historical_sha256": "cd7bd6268303493912a05bf17258e7d4f2ef0b2cbc243ac0f7a1f80b45faf173"
+  },
+  {
+    "file": "192_深圳.xlsx",
+    "uploaded_sha256": "0f4b3112f1d412b6423b0b2201eb20a918d60a7f0a830cb8bc3260afe8cb2aab",
+    "historical_sha256": "0f4b3112f1d412b6423b0b2201eb20a918d60a7f0a830cb8bc3260afe8cb2aab"
+  },
+  {
+    "file": "037_铁岭.xlsx",
+    "uploaded_sha256": "75420eba7a53031c06f09f73242cb820c0ec7f554347f40194211bf94a8e53f8",
+    "historical_sha256": "75420eba7a53031c06f09f73242cb820c0ec7f554347f40194211bf94a8e53f8"
+  },
+  {
+    "file": "153_鹤壁.xlsx",
+    "uploaded_sha256": "e084f6883def25a9c4ac95c71b7b67ebd8b67c193f8fbd23ed03e780351bf1ba",
+    "historical_sha256": "e084f6883def25a9c4ac95c71b7b67ebd8b67c193f8fbd23ed03e780351bf1ba"
+  },
+  {
+    "file": "233_文山州.xlsx",
+    "uploaded_sha256": "6a25980e67d39b83f634b0febac2c170464edf5b11cdb23a7f6e4b75bcfa0ca6",
+    "historical_sha256": "6a25980e67d39b83f634b0febac2c170464edf5b11cdb23a7f6e4b75bcfa0ca6"
+  },
+  {
+    "file": "125_枣庄.xlsx",
+    "uploaded_sha256": "f6a25f1baefd26ae73d91dc9a5eba8e66d4fecf14dcd2a92f089356b6956f81f",
+    "historical_sha256": "f6a25f1baefd26ae73d91dc9a5eba8e66d4fecf14dcd2a92f089356b6956f81f"
+  },
+  {
+    "file": "048_长春.xlsx",
+    "uploaded_sha256": "0207bef42e5d78904b0ee8854fd21dc3bf4ebf56d6c2efb80d7488585028f9e7",
+    "historical_sha256": "0207bef42e5d78904b0ee8854fd21dc3bf4ebf56d6c2efb80d7488585028f9e7"
+  },
+  {
+    "file": "176_益阳.xlsx",
+    "uploaded_sha256": "1d7cbabf8c12fd19fabb65f36eb20039bfb1ed8e44c9caeae60055a9d961580a",
+    "historical_sha256": "1d7cbabf8c12fd19fabb65f36eb20039bfb1ed8e44c9caeae60055a9d961580a"
+  },
+  {
+    "file": "081_绍兴.xlsx",
+    "uploaded_sha256": "be1d4a5a5578c83045ff56d922b43a534e99993d1276c87a0002767a85f5e31e",
+    "historical_sha256": "be1d4a5a5578c83045ff56d922b43a534e99993d1276c87a0002767a85f5e31e"
+  },
+  {
+    "file": "292_林芝.xlsx",
+    "uploaded_sha256": "2ce3aef3549b27e24834e32980d4571278ea673055839ffff047df501778f18b",
+    "historical_sha256": "2ce3aef3549b27e24834e32980d4571278ea673055839ffff047df501778f18b"
+  },
+  {
+    "file": "102_南平.xlsx",
+    "uploaded_sha256": "863492b9a478ac129bb3bbb51745973a49ed885ced48929629bfdb96fa51ba9f",
+    "historical_sha256": "863492b9a478ac129bb3bbb51745973a49ed885ced48929629bfdb96fa51ba9f"
+  },
+  {
+    "file": "078_杭州.xlsx",
+    "uploaded_sha256": "bdd6991030539a11b315d4d334b36f358f954997318f69f3d13bd617fa7b40e7",
+    "historical_sha256": "bdd6991030539a11b315d4d334b36f358f954997318f69f3d13bd617fa7b40e7"
+  },
+  {
+    "file": "183_佛山.xlsx",
+    "uploaded_sha256": "153bc056bfecfb7c2a1978d629012f7e0e8b6b9adb01ba8c4e4c04342f1faee1",
+    "historical_sha256": "153bc056bfecfb7c2a1978d629012f7e0e8b6b9adb01ba8c4e4c04342f1faee1"
+  },
+  {
+    "file": "079_温州.xlsx",
+    "uploaded_sha256": "447305dd51f2d57cc4fbb5d9541e05a871b46b82ec3bf25b1b830200e1f656f0",
+    "historical_sha256": "447305dd51f2d57cc4fbb5d9541e05a871b46b82ec3bf25b1b830200e1f656f0"
+  },
+  {
+    "file": "284_贵港.xlsx",
+    "uploaded_sha256": "e3f290f4d9039eba009e89a0d93ab3f2360c39693ae2cfa608ed6461dc53884f",
+    "historical_sha256": "e3f290f4d9039eba009e89a0d93ab3f2360c39693ae2cfa608ed6461dc53884f"
+  },
+  {
+    "file": "194_湛江.xlsx",
+    "uploaded_sha256": "ad75fb25c487bc417becb31f529df95c672df076bfeacab498a5dc08ef8132ce",
+    "historical_sha256": "ad75fb25c487bc417becb31f529df95c672df076bfeacab498a5dc08ef8132ce"
+  },
+  {
+    "file": "082_舟山.xlsx",
+    "uploaded_sha256": "626c7c85c6349a234ce1bb27d2a8a354f33cba590d811e6adef56da5ed725b0e",
+    "historical_sha256": "626c7c85c6349a234ce1bb27d2a8a354f33cba590d811e6adef56da5ed725b0e"
+  },
+  {
+    "file": "066_扬州.xlsx",
+    "uploaded_sha256": "81508ba79ac65ab9330205266bb21e6155c8079c1bd5551b70a52f3ee8e888d6",
+    "historical_sha256": "81508ba79ac65ab9330205266bb21e6155c8079c1bd5551b70a52f3ee8e888d6"
+  },
+  {
+    "file": "230_丽江.xlsx",
+    "uploaded_sha256": "6917a920731631faaec3ddcfba7ebd364651ebd2ba7f89b8c8f00fd391911785",
+    "historical_sha256": "6917a920731631faaec3ddcfba7ebd364651ebd2ba7f89b8c8f00fd391911785"
+  },
+  {
+    "file": "014_邢台.xlsx",
+    "uploaded_sha256": "82fb3fc672ce060c4f396676ca25b041cc18a1476581d4f838363015762e4ab2",
+    "historical_sha256": "82fb3fc672ce060c4f396676ca25b041cc18a1476581d4f838363015762e4ab2"
+  },
+  {
+    "file": "234_昆明.xlsx",
+    "uploaded_sha256": "3d0bcdf9641948a19620497d5bf6776f4bb27b792a840934f4801d404c7ef185",
+    "historical_sha256": "3d0bcdf9641948a19620497d5bf6776f4bb27b792a840934f4801d404c7ef185"
+  },
+  {
+    "file": "295_吴忠.xlsx",
+    "uploaded_sha256": "1797f278c37dc7bfd94dc481f3396f37d570ed5cf8812bb1a1427ea1fd8acd62",
+    "historical_sha256": "1797f278c37dc7bfd94dc481f3396f37d570ed5cf8812bb1a1427ea1fd8acd62"
+  },
+  {
+    "file": "206_内江.xlsx",
+    "uploaded_sha256": "be28e795d44da2e70e4769a0b5c9c0d51a6bd3c5ed699d23fff5a41b0abf44ad",
+    "historical_sha256": "be28e795d44da2e70e4769a0b5c9c0d51a6bd3c5ed699d23fff5a41b0abf44ad"
+  },
+  {
+    "file": "110_上饶.xlsx",
+    "uploaded_sha256": "944c09b39c999297ce3d01b46f35c2dfb8839fe0224fd7cd99bb8db166587fe1",
+    "historical_sha256": "944c09b39c999297ce3d01b46f35c2dfb8839fe0224fd7cd99bb8db166587fe1"
+  },
+  {
+    "file": "151_郑州.xlsx",
+    "uploaded_sha256": "f1fe216ef4a9343eb55c07c875c13114f58fd77b98a50ff5c32d1e02d34ae9d5",
+    "historical_sha256": "f1fe216ef4a9343eb55c07c875c13114f58fd77b98a50ff5c32d1e02d34ae9d5"
+  },
+  {
+    "file": "227_遵义.xlsx",
+    "uploaded_sha256": "3f8e0c0e1c37911ed7c304c5a76f38ca14aaff8d9eec5e8377e442efd143c4cc",
+    "historical_sha256": "3f8e0c0e1c37911ed7c304c5a76f38ca14aaff8d9eec5e8377e442efd143c4cc"
+  },
+  {
+    "file": "237_曲靖.xlsx",
+    "uploaded_sha256": "5e4ac3ff7ce48fe6293940ba6fbaf101fe9e35187eb8b669512ed6ac6a14908d",
+    "historical_sha256": "5e4ac3ff7ce48fe6293940ba6fbaf101fe9e35187eb8b669512ed6ac6a14908d"
+  },
+  {
+    "file": "072_连云港.xlsx",
+    "uploaded_sha256": "213e478c95e640d21d758e1e627a4d917f5b759a8002d7e8fce6c72c0e9eaafd",
+    "historical_sha256": "213e478c95e640d21d758e1e627a4d917f5b759a8002d7e8fce6c72c0e9eaafd"
+  },
+  {
+    "file": "073_镇江.xlsx",
+    "uploaded_sha256": "769d3535a98dd5ba0d2345ace125b1b82da2dd43d954dc82dc62dad08df8befe",
+    "historical_sha256": "769d3535a98dd5ba0d2345ace125b1b82da2dd43d954dc82dc62dad08df8befe"
+  },
+  {
+    "file": "009_承德.xlsx",
+    "uploaded_sha256": "93d82280e8707c087598d04e2b3a605967e43100319a0019e9602545e1822fdb",
+    "historical_sha256": "93d82280e8707c087598d04e2b3a605967e43100319a0019e9602545e1822fdb"
+  },
+  {
+    "file": "213_成都.xlsx",
+    "uploaded_sha256": "7cf357c93332fe3ae597edff18dbf23883aa0ddd0ea2ce6aed10b2d2388affe1",
+    "historical_sha256": "7cf357c93332fe3ae597edff18dbf23883aa0ddd0ea2ce6aed10b2d2388affe1"
+  },
+  {
+    "file": "254_定西.xlsx",
+    "uploaded_sha256": "97b3fc6bbe0c571c8e53e737bb0d176ead653bdb7efbb2d88ece8ca94fe2fc20",
+    "historical_sha256": "97b3fc6bbe0c571c8e53e737bb0d176ead653bdb7efbb2d88ece8ca94fe2fc20"
+  },
+  {
+    "file": "184_广州.xlsx",
+    "uploaded_sha256": "7c59cec3b053da4a3c220053471edec3811049fcd19bcfff1e5e5ca844b7e33d",
+    "historical_sha256": "7c59cec3b053da4a3c220053471edec3811049fcd19bcfff1e5e5ca844b7e33d"
+  },
+  {
+    "file": "057_鸡西.xlsx",
+    "uploaded_sha256": "86a59c105a5242704675dc29bacb6731bd8324392b6822414e6a7d86c634e0b8",
+    "historical_sha256": "86a59c105a5242704675dc29bacb6731bd8324392b6822414e6a7d86c634e0b8"
+  },
+  {
+    "file": "093_淮南.xlsx",
+    "uploaded_sha256": "292c039a99153bb88b2be59fc7d787b7aaf180d494437a7739f61188ab4b7819",
+    "historical_sha256": "292c039a99153bb88b2be59fc7d787b7aaf180d494437a7739f61188ab4b7819"
+  },
+  {
+    "file": "004_重庆市.xlsx",
+    "uploaded_sha256": "b698c91dbf06d96ccfc7cf339768fd70027886d90da2d6038d8c601443d41531",
+    "historical_sha256": "b698c91dbf06d96ccfc7cf339768fd70027886d90da2d6038d8c601443d41531"
+  },
+  {
+    "file": "140_商丘.xlsx",
+    "uploaded_sha256": "5204338495d8ed5b29af5d315a2dbd2bb41e17b9446db8e8410e3b1a4ae4196b",
+    "historical_sha256": "5204338495d8ed5b29af5d315a2dbd2bb41e17b9446db8e8410e3b1a4ae4196b"
+  },
+  {
+    "file": "055_牡丹江.xlsx",
+    "uploaded_sha256": "a3bb33c800743de2d4c50ef5495914fc037f8ebec92736fedfc3fa53547f3a16",
+    "historical_sha256": "a3bb33c800743de2d4c50ef5495914fc037f8ebec92736fedfc3fa53547f3a16"
+  },
+  {
+    "file": "242_安康.xlsx",
+    "uploaded_sha256": "8d12a0b92b5c5bdae0789a8ab3d354e49e1d350b7ad47ba6919f50d86a448af7",
+    "historical_sha256": "8d12a0b92b5c5bdae0789a8ab3d354e49e1d350b7ad47ba6919f50d86a448af7"
+  },
+  {
+    "file": "114_宜春.xlsx",
+    "uploaded_sha256": "28bd32708af6f4dac47994f0060f9bcae8c80554a50f3ebbb2ece088631edabe",
+    "historical_sha256": "28bd32708af6f4dac47994f0060f9bcae8c80554a50f3ebbb2ece088631edabe"
+  },
+  {
+    "file": "152_驻马店.xlsx",
+    "uploaded_sha256": "04eb06a4fdd47866e5e0c4cbfe47f9eaf49f711f6119226a27774d9366a312d9",
+    "historical_sha256": "04eb06a4fdd47866e5e0c4cbfe47f9eaf49f711f6119226a27774d9366a312d9"
+  },
+  {
+    "file": "085_亳州.xlsx",
+    "uploaded_sha256": "006435812355254afb938b894abe62ae4b3996e389977d2fab06b91d7a0631f6",
+    "historical_sha256": "006435812355254afb938b894abe62ae4b3996e389977d2fab06b91d7a0631f6"
+  },
+  {
+    "file": "208_宜宾.xlsx",
+    "uploaded_sha256": "07ac51676557a6ced92592d0334b5cf8cbb36549d0f9a3df32192f99485ad5f3",
+    "historical_sha256": "07ac51676557a6ced92592d0334b5cf8cbb36549d0f9a3df32192f99485ad5f3"
+  },
+  {
+    "file": "263_海东.xlsx",
+    "uploaded_sha256": "145e5181c0b04b9d774c3c3249bcd06542c4db5eb5e9e1ad87f90c099211e894",
+    "historical_sha256": "145e5181c0b04b9d774c3c3249bcd06542c4db5eb5e9e1ad87f90c099211e894"
+  },
+  {
+    "file": "050_伊春.xlsx",
+    "uploaded_sha256": "fadf915058222b6d3c4c1bdbf9ba9193697c643cf45d063f7e75ca7fcf5f0601",
+    "historical_sha256": "fadf915058222b6d3c4c1bdbf9ba9193697c643cf45d063f7e75ca7fcf5f0601"
+  },
+  {
+    "file": "044_白城.xlsx",
+    "uploaded_sha256": "9c095ce9452a545585202a04e9bdf20537a2cf7b0651f0639179c1c9751bd7fd",
+    "historical_sha256": "9c095ce9452a545585202a04e9bdf20537a2cf7b0651f0639179c1c9751bd7fd"
+  },
+  {
+    "file": "239_玉溪.xlsx",
+    "uploaded_sha256": "3cb00c2c3190ae2f9f5f73c02129bcc25348f0787bb4f0cdb8cac41c8b0c7794",
+    "historical_sha256": "3cb00c2c3190ae2f9f5f73c02129bcc25348f0787bb4f0cdb8cac41c8b0c7794"
+  },
+  {
+    "file": "059_黑河.xlsx",
+    "uploaded_sha256": "1495681ebf845247942e96f95bf933fabe7c2cdafa7cb0df30dae68515dcb320",
+    "historical_sha256": "1495681ebf845247942e96f95bf933fabe7c2cdafa7cb0df30dae68515dcb320"
+  },
+  {
+    "file": "097_铜陵.xlsx",
+    "uploaded_sha256": "5d904fb6ea2850341ceecfed82fdbd78f12d1a497663fceb94712b257bfd8e02",
+    "historical_sha256": "5d904fb6ea2850341ceecfed82fdbd78f12d1a497663fceb94712b257bfd8e02"
+  },
+  {
+    "file": "099_马鞍山.xlsx",
+    "uploaded_sha256": "c9ae29d93e99fb53f1f27b9bb724c32fd2569cd6efa0fc9cf52dc3b9649e84b8",
+    "historical_sha256": "c9ae29d93e99fb53f1f27b9bb724c32fd2569cd6efa0fc9cf52dc3b9649e84b8"
+  },
+  {
+    "file": "241_商洛.xlsx",
+    "uploaded_sha256": "6d5d4b3bfcf72b8eb86af82204d90e415232211069201608a522970271812345",
+    "historical_sha256": "6d5d4b3bfcf72b8eb86af82204d90e415232211069201608a522970271812345"
+  },
+  {
+    "file": "251_兰州.xlsx",
+    "uploaded_sha256": "a7e433d83497ffea84d7580fe29ead2b9f25cc2e56fe94470b728b5429c96874",
+    "historical_sha256": "a7e433d83497ffea84d7580fe29ead2b9f25cc2e56fe94470b728b5429c96874"
+  },
+  {
+    "file": "010_沧州.xlsx",
+    "uploaded_sha256": "5b03e07901b696ee68039e0b074c8903dfec5c99d4259d94f282746b75dcca31",
+    "historical_sha256": "5b03e07901b696ee68039e0b074c8903dfec5c99d4259d94f282746b75dcca31"
+  },
+  {
+    "file": "163_襄阳.xlsx",
+    "uploaded_sha256": "b67710f0289fd695c29d2d0b29d824ee2fadd7914cab0727ee1dbf41665aaf72",
+    "historical_sha256": "b67710f0289fd695c29d2d0b29d824ee2fadd7914cab0727ee1dbf41665aaf72"
+  },
+  {
+    "file": "168_娄底.xlsx",
+    "uploaded_sha256": "1068c1bae8daa7779c4abfb7184e0ed0a9a006dfccd85ccca7a111e0bc9c43f1",
+    "historical_sha256": "1068c1bae8daa7779c4abfb7184e0ed0a9a006dfccd85ccca7a111e0bc9c43f1"
+  },
+  {
+    "file": "024_运城.xlsx",
+    "uploaded_sha256": "696b70a9a668eac399a1890108c2890498cf28f0c4d54d636b030dffc41e8d7e",
+    "historical_sha256": "696b70a9a668eac399a1890108c2890498cf28f0c4d54d636b030dffc41e8d7e"
+  },
+  {
+    "file": "056_绥化.xlsx",
+    "uploaded_sha256": "22e4a4aa0952ae6612281a0d6415165116da4746c839953fcfc553e826fa0bd7",
+    "historical_sha256": "22e4a4aa0952ae6612281a0d6415165116da4746c839953fcfc553e826fa0bd7"
+  },
+  {
+    "file": "203_海口.xlsx",
+    "uploaded_sha256": "595772a2f533b633556dab47e8561f6a0bfcc6f1e3c49e044b1d7319efc8d0c4",
+    "historical_sha256": "595772a2f533b633556dab47e8561f6a0bfcc6f1e3c49e044b1d7319efc8d0c4"
+  },
+  {
+    "file": "025_长治.xlsx",
+    "uploaded_sha256": "a7209dfd87521238803404551483366a9b03e6d42a07b42f8cb27a2b0fa58564",
+    "historical_sha256": "a7209dfd87521238803404551483366a9b03e6d42a07b42f8cb27a2b0fa58564"
+  },
+  {
+    "file": "247_渭南.xlsx",
+    "uploaded_sha256": "12157bb29c388b15f76ee614fedef60ddd8293a44079a763afed28de9e72947c",
+    "historical_sha256": "12157bb29c388b15f76ee614fedef60ddd8293a44079a763afed28de9e72947c"
+  },
+  {
+    "file": "265_西宁.xlsx",
+    "uploaded_sha256": "7997ea501e543495c8484bc950ab587efa3ea2f22ad5f8a644183ed837fb2a3f",
+    "historical_sha256": "7997ea501e543495c8484bc950ab587efa3ea2f22ad5f8a644183ed837fb2a3f"
+  },
+  {
+    "file": "141_安阳.xlsx",
+    "uploaded_sha256": "69c3dd4e3a7a74c41116c71cbaa53269a91a6aaa3af3ea834127112414f826b4",
+    "historical_sha256": "69c3dd4e3a7a74c41116c71cbaa53269a91a6aaa3af3ea834127112414f826b4"
+  },
+  {
+    "file": "302_石河子.xlsx",
+    "uploaded_sha256": "73809b7852bd6a856b28897718dc66efba8d06c152bd5ffe431eb9cf9ad0fa10",
+    "historical_sha256": "73809b7852bd6a856b28897718dc66efba8d06c152bd5ffe431eb9cf9ad0fa10"
+  },
+  {
+    "file": "043_松原.xlsx",
+    "uploaded_sha256": "642185cb279c6f290d6b2a0a4434710241e0c836e028c13b9decafd5c44dd12d",
+    "historical_sha256": "642185cb279c6f290d6b2a0a4434710241e0c836e028c13b9decafd5c44dd12d"
+  },
+  {
+    "file": "020_忻州.xlsx",
+    "uploaded_sha256": "564a4fa2e654a1dbf5998f9009bc515a3fe1a10ebcdca5172af00b5c9a8cc7d7",
+    "historical_sha256": "564a4fa2e654a1dbf5998f9009bc515a3fe1a10ebcdca5172af00b5c9a8cc7d7"
+  },
+  {
+    "file": "300_吐鲁番.xlsx",
+    "uploaded_sha256": "0c968c356416add7ac602c7fdd98c17e833b6fb8f87db1ee0c039b37c9e394ea",
+    "historical_sha256": "0c968c356416add7ac602c7fdd98c17e833b6fb8f87db1ee0c039b37c9e394ea"
+  },
+  {
+    "file": "104_宁德.xlsx",
+    "uploaded_sha256": "40d9fed2c7fba2b531a995abc736fadd6971ac90bb153d72bfd42abeef26eb21",
+    "historical_sha256": "40d9fed2c7fba2b531a995abc736fadd6971ac90bb153d72bfd42abeef26eb21"
+  },
+  {
+    "file": "038_锦州.xlsx",
+    "uploaded_sha256": "5aaaa7aedc5824725627b516c3b6b192d70fc60330b5956d5c1c4fed6e3e7ea0",
+    "historical_sha256": "5aaaa7aedc5824725627b516c3b6b192d70fc60330b5956d5c1c4fed6e3e7ea0"
+  },
+  {
+    "file": "031_本溪.xlsx",
+    "uploaded_sha256": "4cd5c52da959cab91ef035d9f35828317663351784d8427eb61b9b5313fc45ec",
+    "historical_sha256": "4cd5c52da959cab91ef035d9f35828317663351784d8427eb61b9b5313fc45ec"
+  },
+  {
+    "file": "154_仙桃.xlsx",
+    "uploaded_sha256": "6937e0ffe001e77eebe703df88c3ddd28b2ed3005e5ce20398a680fcdcf47dd2",
+    "historical_sha256": "6937e0ffe001e77eebe703df88c3ddd28b2ed3005e5ce20398a680fcdcf47dd2"
+  },
+  {
+    "file": "106_漳州.xlsx",
+    "uploaded_sha256": "0dd4de67e37b4c13a1555da49c113ef5900ca8f2b02ad91454947d994a596fb7",
+    "historical_sha256": "0dd4de67e37b4c13a1555da49c113ef5900ca8f2b02ad91454947d994a596fb7"
+  },
+  {
+    "file": "301_哈密.xlsx",
+    "uploaded_sha256": "bb1b53d6dc58054269ef285edb4167ca390ac12c70096b547d6238fb6bc3221a",
+    "historical_sha256": "bb1b53d6dc58054269ef285edb4167ca390ac12c70096b547d6238fb6bc3221a"
+  },
+  {
+    "file": "039_阜新.xlsx",
+    "uploaded_sha256": "d6af41f5d580ef755903bae5d9a0ed9559239fcd8ebd67d68c221a745ef3329b",
+    "historical_sha256": "d6af41f5d580ef755903bae5d9a0ed9559239fcd8ebd67d68c221a745ef3329b"
+  },
+  {
+    "file": "274_北海.xlsx",
+    "uploaded_sha256": "543518e028888e85fe4e820792e9719808b8cbc32e8a4e1c258a64c871a9fe41",
+    "historical_sha256": "543518e028888e85fe4e820792e9719808b8cbc32e8a4e1c258a64c871a9fe41"
+  },
+  {
+    "file": "260_酒泉.xlsx",
+    "uploaded_sha256": "1e7b5764d6607735f20ae248ee9bf7d5f5e6d8920dac9d98d862cb68d78b77ea",
+    "historical_sha256": "1e7b5764d6607735f20ae248ee9bf7d5f5e6d8920dac9d98d862cb68d78b77ea"
+  },
+  {
+    "file": "216_眉山.xlsx",
+    "uploaded_sha256": "70fffc85389bfd79a7164d834bc4d40fc8fe976da65d685d43ae13b114f459cb",
+    "historical_sha256": "70fffc85389bfd79a7164d834bc4d40fc8fe976da65d685d43ae13b114f459cb"
+  },
+  {
+    "file": "164_鄂州.xlsx",
+    "uploaded_sha256": "88e875f8a47cc49014be47c0e6ced2a76746d743d10aa8fb89b78da96bbd54c5",
+    "historical_sha256": "88e875f8a47cc49014be47c0e6ced2a76746d743d10aa8fb89b78da96bbd54c5"
+  },
+  {
+    "file": "133_聊城.xlsx",
+    "uploaded_sha256": "18c5a475cfd6fefad0eb929a793f1839c24d55f1c27461653e0bcf3402e9c970",
+    "historical_sha256": "18c5a475cfd6fefad0eb929a793f1839c24d55f1c27461653e0bcf3402e9c970"
+  },
+  {
+    "file": "229_临沧.xlsx",
+    "uploaded_sha256": "0be640a1c91e9650c85b3380a186a5f53386f0d04b791d8c96ad30998f1c0bdc",
+    "historical_sha256": "0be640a1c91e9650c85b3380a186a5f53386f0d04b791d8c96ad30998f1c0bdc"
+  },
+  {
+    "file": "218_自贡.xlsx",
+    "uploaded_sha256": "adfdf35fbec1c40fa3f3dfcf5d176a756caa5503103b3a49ddf68998c5df96e8",
+    "historical_sha256": "adfdf35fbec1c40fa3f3dfcf5d176a756caa5503103b3a49ddf68998c5df96e8"
+  },
+  {
+    "file": "187_梅州.xlsx",
+    "uploaded_sha256": "27019efea77880d0fca12fd171f9e03b674beab2dd9d53d1c0a5d68717382013",
+    "historical_sha256": "27019efea77880d0fca12fd171f9e03b674beab2dd9d53d1c0a5d68717382013"
+  },
+  {
+    "file": "162_荆门.xlsx",
+    "uploaded_sha256": "4be799fb9e99c6a3f39a8a3bac55da648c9b1e50ca3c2bc57427ad6f45eeab23",
+    "historical_sha256": "4be799fb9e99c6a3f39a8a3bac55da648c9b1e50ca3c2bc57427ad6f45eeab23"
+  },
+  {
+    "file": "053_哈尔滨.xlsx",
+    "uploaded_sha256": "fa41b816a1070ff09747a8979ce047378b8f5d4fbe465e8c8a9eff661ca23939",
+    "historical_sha256": "fa41b816a1070ff09747a8979ce047378b8f5d4fbe465e8c8a9eff661ca23939"
+  },
+  {
+    "file": "220_达州.xlsx",
+    "uploaded_sha256": "f1edc842c7f2f356c578a395ef73fcd5deb6decf755e08dbc7306363289f02cf",
+    "historical_sha256": "f1edc842c7f2f356c578a395ef73fcd5deb6decf755e08dbc7306363289f02cf"
+  },
+  {
+    "file": "069_淮安.xlsx",
+    "uploaded_sha256": "6b44563bacf49c05d8f9b0d66a9f3d0759ca3f2d42e0b254dfa6351afc291ceb",
+    "historical_sha256": "6b44563bacf49c05d8f9b0d66a9f3d0759ca3f2d42e0b254dfa6351afc291ceb"
+  },
+  {
+    "file": "245_榆林.xlsx",
+    "uploaded_sha256": "dff3a41046fe73b0cb8f76224756c48020db73cc92e0f26321509039355bc112",
+    "historical_sha256": "dff3a41046fe73b0cb8f76224756c48020db73cc92e0f26321509039355bc112"
+  },
+  {
+    "file": "054_大庆.xlsx",
+    "uploaded_sha256": "b14594c35b670007e78b804161e99a5c07c47eb7954c63dbdd18ad773a24f4e5",
+    "historical_sha256": "b14594c35b670007e78b804161e99a5c07c47eb7954c63dbdd18ad773a24f4e5"
+  },
+  {
+    "file": "228_铜仁.xlsx",
+    "uploaded_sha256": "6829386c01e4c608a090340cd35d1e4e7386c6c6fe678c0523a88917c94287bd",
+    "historical_sha256": "6829386c01e4c608a090340cd35d1e4e7386c6c6fe678c0523a88917c94287bd"
+  },
+  {
+    "file": "182_中山.xlsx",
+    "uploaded_sha256": "a8a58c00a1daaa8a1fc560ea0f437a748432b5c6e2f9b0ce0c3d10526e02d81a",
+    "historical_sha256": "a8a58c00a1daaa8a1fc560ea0f437a748432b5c6e2f9b0ce0c3d10526e02d81a"
+  },
+  {
+    "file": "147_漯河.xlsx",
+    "uploaded_sha256": "51883861ffa6c6ce58183940895de124d09483eebbe7057f870b23a1c7c243aa",
+    "historical_sha256": "51883861ffa6c6ce58183940895de124d09483eebbe7057f870b23a1c7c243aa"
+  },
+  {
+    "file": "064_常州.xlsx",
+    "uploaded_sha256": "8393d7a525b77790146e491b28372a43becd435bf7c8ea78783cb54183da0a59",
+    "historical_sha256": "8393d7a525b77790146e491b28372a43becd435bf7c8ea78783cb54183da0a59"
+  },
+  {
+    "file": "248_西安.xlsx",
+    "uploaded_sha256": "c32d65d4eac19b9edda471f5a431ebac7aaf1bdfeddb6b5a040bf3554a19c197",
+    "historical_sha256": "c32d65d4eac19b9edda471f5a431ebac7aaf1bdfeddb6b5a040bf3554a19c197"
+  },
+  {
+    "file": "052_双鸭山.xlsx",
+    "uploaded_sha256": "b1fefd98d987eb79898623ba91500d24764dbfd754aac015002faa825d5af7ce",
+    "historical_sha256": "b1fefd98d987eb79898623ba91500d24764dbfd754aac015002faa825d5af7ce"
+  },
+  {
+    "file": "167_黄石.xlsx",
+    "uploaded_sha256": "f8dc85bb43b5c713e6ac52d107a6b667f5f54ac3ad108456dc8e1ac10977b7e6",
+    "historical_sha256": "f8dc85bb43b5c713e6ac52d107a6b667f5f54ac3ad108456dc8e1ac10977b7e6"
+  },
+  {
+    "file": "257_张掖.xlsx",
+    "uploaded_sha256": "b658eaeed2ced4294125c0c8d21915c637f0532ebe12597ab1fa690cb79d55b6",
+    "historical_sha256": "b658eaeed2ced4294125c0c8d21915c637f0532ebe12597ab1fa690cb79d55b6"
+  },
+  {
+    "file": "119_赣州.xlsx",
+    "uploaded_sha256": "8dfcd3d118768b1be2072fb36ffc25bbe76e6c06313409271c3ce2e0dc412942",
+    "historical_sha256": "8dfcd3d118768b1be2072fb36ffc25bbe76e6c06313409271c3ce2e0dc412942"
+  },
+  {
+    "file": "080_湖州.xlsx",
+    "uploaded_sha256": "4b1b1670548541773de36edd908c2c82039a5e6f9ae38cd12a1729dc17e3b630",
+    "historical_sha256": "4b1b1670548541773de36edd908c2c82039a5e6f9ae38cd12a1729dc17e3b630"
+  },
+  {
+    "file": "042_四平.xlsx",
+    "uploaded_sha256": "858a6b800efadc0858abe2706d3c2fc7c3a1c6db20d95be4ee1f969f3ffdd8b1",
+    "historical_sha256": "858a6b800efadc0858abe2706d3c2fc7c3a1c6db20d95be4ee1f969f3ffdd8b1"
+  },
+  {
+    "file": "120_鹰潭.xlsx",
+    "uploaded_sha256": "d9e4005ec888ef4e0228c54d706c1573daf68b5dfba969eb2d42804ce49cc185",
+    "historical_sha256": "d9e4005ec888ef4e0228c54d706c1573daf68b5dfba969eb2d42804ce49cc185"
+  },
+  {
+    "file": "205_乐山.xlsx",
+    "uploaded_sha256": "c4f98304a30ec3afb2e2d1089e37ba4631e30435fd4743d4703cf879f7f0a322",
+    "historical_sha256": "c4f98304a30ec3afb2e2d1089e37ba4631e30435fd4743d4703cf879f7f0a322"
+  },
+  {
+    "file": "269_呼和浩特.xlsx",
+    "uploaded_sha256": "d40ec9b7755d6f86a56c2d74840cba1bac8ab6153e0113883dfe8320e46a8c05",
+    "historical_sha256": "d40ec9b7755d6f86a56c2d74840cba1bac8ab6153e0113883dfe8320e46a8c05"
+  },
+  {
+    "file": "144_新乡.xlsx",
+    "uploaded_sha256": "175448c6bf686234255a72e63e56a242ac6a2d44bb248ecef0da4793ea356ad8",
+    "historical_sha256": "175448c6bf686234255a72e63e56a242ac6a2d44bb248ecef0da4793ea356ad8"
+  },
+  {
+    "file": "276_崇左.xlsx",
+    "uploaded_sha256": "dab935dc696a1e417bf857fe055a1adaea8bfdcc48d955bc101fdb2f2126d60c",
+    "historical_sha256": "dab935dc696a1e417bf857fe055a1adaea8bfdcc48d955bc101fdb2f2126d60c"
+  },
+  {
+    "file": "138_南阳.xlsx",
+    "uploaded_sha256": "7c8d2156d7bab98e1d564af4246d6f9701d70241eb51c42a22ad14e194dbcd23",
+    "historical_sha256": "7c8d2156d7bab98e1d564af4246d6f9701d70241eb51c42a22ad14e194dbcd23"
+  },
+  {
+    "file": "088_安庆.xlsx",
+    "uploaded_sha256": "db43c5bb22973aa085dcb3fac90faa4df8126c7970a80faac15a6ea74698c609",
+    "historical_sha256": "db43c5bb22973aa085dcb3fac90faa4df8126c7970a80faac15a6ea74698c609"
+  },
+  {
+    "file": "293_那曲.xlsx",
+    "uploaded_sha256": "aab3e03fd346cbe098bbe138bcc954ba3b6fb6fe9f1cc2e2a633f3337e175aa9",
+    "historical_sha256": "aab3e03fd346cbe098bbe138bcc954ba3b6fb6fe9f1cc2e2a633f3337e175aa9"
+  },
+  {
+    "file": "273_鄂尔多斯.xlsx",
+    "uploaded_sha256": "65bc192ad3478f66998d33f908ab17580231d19046121e6175bf3958556fd99b",
+    "historical_sha256": "65bc192ad3478f66998d33f908ab17580231d19046121e6175bf3958556fd99b"
+  },
+  {
+    "file": "016_临汾.xlsx",
+    "uploaded_sha256": "926c3d7c5ade9fbc1a3ae8de21d8b45b960d315f9b47717c42c6e8795a524dbd",
+    "historical_sha256": "926c3d7c5ade9fbc1a3ae8de21d8b45b960d315f9b47717c42c6e8795a524dbd"
+  },
+  {
+    "file": "087_合肥.xlsx",
+    "uploaded_sha256": "810acf31db4b0adba26c5b96e55c4a74cb735c9501ddddcfb009a9ea1734bcdd",
+    "historical_sha256": "810acf31db4b0adba26c5b96e55c4a74cb735c9501ddddcfb009a9ea1734bcdd"
+  },
+  {
+    "file": "005_保定.xlsx",
+    "uploaded_sha256": "76ee8f63416a21225619452e5045071ec7a65ae83bf9f046e8db70927a5ec6a9",
+    "historical_sha256": "76ee8f63416a21225619452e5045071ec7a65ae83bf9f046e8db70927a5ec6a9"
+  },
+  {
+    "file": "261_金昌.xlsx",
+    "uploaded_sha256": "11b41d17d8aeb1709ef97d678502b63e9385d5fc12e928cae81b4d3516898e6c",
+    "historical_sha256": "11b41d17d8aeb1709ef97d678502b63e9385d5fc12e928cae81b4d3516898e6c"
+  },
+  {
+    "file": "018_大同.xlsx",
+    "uploaded_sha256": "ec48d99499d5dc3132790e7e1c7f24e56dc572464be0ae92e5ce54778073ccd8",
+    "historical_sha256": "ec48d99499d5dc3132790e7e1c7f24e56dc572464be0ae92e5ce54778073ccd8"
+  },
+  {
+    "file": "046_辽源.xlsx",
+    "uploaded_sha256": "d624cc9d95612c6602ef52edfaef7bd838cab0e21502c2a15447048d1c180f96",
+    "historical_sha256": "d624cc9d95612c6602ef52edfaef7bd838cab0e21502c2a15447048d1c180f96"
+  },
+  {
+    "file": "060_齐齐哈尔.xlsx",
+    "uploaded_sha256": "144e2225d4a9b5c9ab2992ddde3a0edec9df3cf207e9fdd1091e130ea4030a7e",
+    "historical_sha256": "144e2225d4a9b5c9ab2992ddde3a0edec9df3cf207e9fdd1091e130ea4030a7e"
+  },
+  {
+    "file": "013_衡水.xlsx",
+    "uploaded_sha256": "b6fb178bf1a92ddfef9a47065fcfb734534110a8e7a34d58e66f2b9f39ae6214",
+    "historical_sha256": "b6fb178bf1a92ddfef9a47065fcfb734534110a8e7a34d58e66f2b9f39ae6214"
+  },
+  {
+    "file": "030_朝阳.xlsx",
+    "uploaded_sha256": "ea079294199249d71e182a4cba515fb3dd93a9518014f3f3015ea87dc565d3fc",
+    "historical_sha256": "ea079294199249d71e182a4cba515fb3dd93a9518014f3f3015ea87dc565d3fc"
+  },
+  {
+    "file": "074_丽水.xlsx",
+    "uploaded_sha256": "eea25106788b3ca2eeccf6a27a3765a149f813025bda9b29173e6b7f450d181c",
+    "historical_sha256": "eea25106788b3ca2eeccf6a27a3765a149f813025bda9b29173e6b7f450d181c"
+  },
+  {
+    "file": "283_百色.xlsx",
+    "uploaded_sha256": "93fdbc9218225f728151fb479eef7b2033832c30647fb4e426022352eb4b4986",
+    "historical_sha256": "93fdbc9218225f728151fb479eef7b2033832c30647fb4e426022352eb4b4986"
+  },
+  {
+    "file": "028_大连.xlsx",
+    "uploaded_sha256": "b4c3a53f82c48c8d8c6c88c93643b96a3fef89ca8627be0f77c05d59f930724b",
+    "historical_sha256": "b4c3a53f82c48c8d8c6c88c93643b96a3fef89ca8627be0f77c05d59f930724b"
+  },
+  {
+    "file": "195_潮州.xlsx",
+    "uploaded_sha256": "9cc6de0801fb6f8b7307564c958413499bfdd3a47b5071fdb0083ba0efa47813",
+    "historical_sha256": "9cc6de0801fb6f8b7307564c958413499bfdd3a47b5071fdb0083ba0efa47813"
+  },
+  {
+    "file": "266_乌兰察布.xlsx",
+    "uploaded_sha256": "003ee8a80135ea7456c0bacebb5d6bdb98dabfaee99f36147e0214109890ee6e",
+    "historical_sha256": "003ee8a80135ea7456c0bacebb5d6bdb98dabfaee99f36147e0214109890ee6e"
+  },
+  {
+    "file": "061_南京.xlsx",
+    "uploaded_sha256": "170e83fe52505faddfc99408966b16658e91bd5de117b2df51013a671dab0b14",
+    "historical_sha256": "170e83fe52505faddfc99408966b16658e91bd5de117b2df51013a671dab0b14"
+  },
+  {
+    "file": "166_黄冈.xlsx",
+    "uploaded_sha256": "30b5b36db9d72ce12f99e5d0214a4a19aff795ec3ca9196a832dd77d0c398931",
+    "historical_sha256": "30b5b36db9d72ce12f99e5d0214a4a19aff795ec3ca9196a832dd77d0c398931"
+  },
+  {
+    "file": "157_孝感.xlsx",
+    "uploaded_sha256": "3bfde7404e0f78a88d36e460681db425fa4b93d72fa3abb05601be9aea7aa895",
+    "historical_sha256": "3bfde7404e0f78a88d36e460681db425fa4b93d72fa3abb05601be9aea7aa895"
+  },
+  {
+    "file": "268_包头.xlsx",
+    "uploaded_sha256": "03bd0f312b33bbd40c557652b9723c206ab9b8d5f9cb2aa7fca8c018a0e9ea1a",
+    "historical_sha256": "03bd0f312b33bbd40c557652b9723c206ab9b8d5f9cb2aa7fca8c018a0e9ea1a"
+  },
+  {
+    "file": "023_朔州.xlsx",
+    "uploaded_sha256": "22f6b39f68f4fc6d73797e86d55c4b0c1c6dfe6c226056ff7b7e9511db4a05b4",
+    "historical_sha256": "22f6b39f68f4fc6d73797e86d55c4b0c1c6dfe6c226056ff7b7e9511db4a05b4"
+  },
+  {
+    "file": "172_怀化.xlsx",
+    "uploaded_sha256": "5c946d5870ba7394c99c0dcd6861ebc896cc1eac5fe42503cda5e8d939bd56da",
+    "historical_sha256": "5c946d5870ba7394c99c0dcd6861ebc896cc1eac5fe42503cda5e8d939bd56da"
+  },
+  {
+    "file": "222_雅安.xlsx",
+    "uploaded_sha256": "be4788effe31d4338a8efb5d4c254d9e20c161022e1eee818cb8db6999b92525",
+    "historical_sha256": "be4788effe31d4338a8efb5d4c254d9e20c161022e1eee818cb8db6999b92525"
+  },
+  {
+    "file": "058_鹤岗.xlsx",
+    "uploaded_sha256": "4994afd544662d7f98c8d69c8fb1dc9544b8db5abaada12078a644c5ec5559c5",
+    "historical_sha256": "4994afd544662d7f98c8d69c8fb1dc9544b8db5abaada12078a644c5ec5559c5"
+  },
+  {
+    "file": "279_桂林.xlsx",
+    "uploaded_sha256": "c8977e0ea0ebc287e0346c60cc20974c6f55a69731bc79ef4c2334af5f696b3b",
+    "historical_sha256": "c8977e0ea0ebc287e0346c60cc20974c6f55a69731bc79ef4c2334af5f696b3b"
+  },
+  {
+    "file": "291_昌都.xlsx",
+    "uploaded_sha256": "19daf398a3bf76a4f01482229f3ea9d885ff02835bd22427cf209616ec4f6460",
+    "historical_sha256": "19daf398a3bf76a4f01482229f3ea9d885ff02835bd22427cf209616ec4f6460"
+  },
+  {
+    "file": "026_阳泉.xlsx",
+    "uploaded_sha256": "c714ce3f6f46fddea2cb32c1c339c097468f64ceae93ec60bc3c216c961e402a",
+    "historical_sha256": "c714ce3f6f46fddea2cb32c1c339c097468f64ceae93ec60bc3c216c961e402a"
+  },
+  {
+    "file": "108_莆田.xlsx",
+    "uploaded_sha256": "cdca9b7a010b1e6c536f9239787171c07c73e7ba595b9bcbf64faacb3fe2a8a3",
+    "historical_sha256": "cdca9b7a010b1e6c536f9239787171c07c73e7ba595b9bcbf64faacb3fe2a8a3"
+  },
+  {
+    "file": "223_六盘水.xlsx",
+    "uploaded_sha256": "3a9dcc7401faa37271f549ee3ac9e0b5b6df03c1dece01f6ce4d0c79e3a15c98",
+    "historical_sha256": "3a9dcc7401faa37271f549ee3ac9e0b5b6df03c1dece01f6ce4d0c79e3a15c98"
+  },
+  {
+    "file": "035_葫芦岛.xlsx",
+    "uploaded_sha256": "609dff4facc04fccb1b293cde9f0523453c317884a162b8bb434cb9fcdb81589",
+    "historical_sha256": "609dff4facc04fccb1b293cde9f0523453c317884a162b8bb434cb9fcdb81589"
+  },
+  {
+    "file": "175_湘潭.xlsx",
+    "uploaded_sha256": "9574b28def6b1d8848174b60bf77d7afb632424a1418569f59de5317946dcc60",
+    "historical_sha256": "9574b28def6b1d8848174b60bf77d7afb632424a1418569f59de5317946dcc60"
+  },
+  {
+    "file": "179_郴州.xlsx",
+    "uploaded_sha256": "a7c1de044eb5ac6f47aabfef3331730aba2fc4ffbfc92b2407576d60cae5585c",
+    "historical_sha256": "a7c1de044eb5ac6f47aabfef3331730aba2fc4ffbfc92b2407576d60cae5585c"
+  },
+  {
+    "file": "297_石嘴山.xlsx",
+    "uploaded_sha256": "507a115bd08f2e60f4086eceb10b8a0e26953b6c8e4878a589218c0e384b03da",
+    "historical_sha256": "507a115bd08f2e60f4086eceb10b8a0e26953b6c8e4878a589218c0e384b03da"
+  },
+  {
+    "file": "278_柳州.xlsx",
+    "uploaded_sha256": "17df5995b2d97736bde75949db36cdbc723bc1c43c3ba872c8287c7e75a4650b",
+    "historical_sha256": "17df5995b2d97736bde75949db36cdbc723bc1c43c3ba872c8287c7e75a4650b"
+  },
+  {
+    "file": "156_咸宁.xlsx",
+    "uploaded_sha256": "b0b735bd918bd4014fb8061a88a427dbcc98a4845652a28e4b1428d3a3675246",
+    "historical_sha256": "b0b735bd918bd4014fb8061a88a427dbcc98a4845652a28e4b1428d3a3675246"
+  },
+  {
+    "file": "019_太原.xlsx",
+    "uploaded_sha256": "227b54e7c8bfbdf99cc3c283e1e6327a1c3fc9cb6f01bef184aa64aa348b8391",
+    "historical_sha256": "227b54e7c8bfbdf99cc3c283e1e6327a1c3fc9cb6f01bef184aa64aa348b8391"
+  },
+  {
+    "file": "267_乌海市.xlsx",
+    "uploaded_sha256": "fb2bd0ca2807d6dda07a26a416c1c2adefaecca6ba92ab5e477cf6ad67a9d214",
+    "historical_sha256": "fb2bd0ca2807d6dda07a26a416c1c2adefaecca6ba92ab5e477cf6ad67a9d214"
+  },
+  {
+    "file": "124_日照.xlsx",
+    "uploaded_sha256": "d2967fa8a64db3d4c7684d39897794affe07e98514c1aafd75c503014a45f1d7",
+    "historical_sha256": "d2967fa8a64db3d4c7684d39897794affe07e98514c1aafd75c503014a45f1d7"
+  },
+  {
+    "file": "127_济南.xlsx",
+    "uploaded_sha256": "08cc6a7bcba6314691445aadfc63af30094f1b4875329c09340d5dc330dd7895",
+    "historical_sha256": "08cc6a7bcba6314691445aadfc63af30094f1b4875329c09340d5dc330dd7895"
+  },
+  {
+    "file": "249_铜川.xlsx",
+    "uploaded_sha256": "8b561124d8955c53063a3848cba687b7f3ef0a209ad3209e86510b0d3fdb12c7",
+    "historical_sha256": "8b561124d8955c53063a3848cba687b7f3ef0a209ad3209e86510b0d3fdb12c7"
+  },
+  {
+    "file": "129_淄博.xlsx",
+    "uploaded_sha256": "3c646d6fea67f08523763870aeaa0dd63d054f09ca39ca5c911286b66a8b35c0",
+    "historical_sha256": "3c646d6fea67f08523763870aeaa0dd63d054f09ca39ca5c911286b66a8b35c0"
+  },
+  {
+    "file": "196_珠海.xlsx",
+    "uploaded_sha256": "ba7e23829306f7057388e298c1cc87399a77715fef141198f8b0a64af1efa602",
+    "historical_sha256": "ba7e23829306f7057388e298c1cc87399a77715fef141198f8b0a64af1efa602"
+  },
+  {
+    "file": "161_荆州.xlsx",
+    "uploaded_sha256": "bd84d4cc9d0c5a8673f77e94e5ea4d98a03ddb2192d472d87b03c00a0dba5e91",
+    "historical_sha256": "bd84d4cc9d0c5a8673f77e94e5ea4d98a03ddb2192d472d87b03c00a0dba5e91"
+  },
+  {
+    "file": "214_攀枝花.xlsx",
+    "uploaded_sha256": "e1b55e82950ea2311759eb3fb1f0dc4bb21380f6b94eba5b078a457ecbc8526a",
+    "historical_sha256": "e1b55e82950ea2311759eb3fb1f0dc4bb21380f6b94eba5b078a457ecbc8526a"
+  },
+  {
+    "file": "117_景德镇.xlsx",
+    "uploaded_sha256": "dc7159fe4aaa000ecc33273423f1ee83b38aa681698c86132221c29acc8d040c",
+    "historical_sha256": "dc7159fe4aaa000ecc33273423f1ee83b38aa681698c86132221c29acc8d040c"
+  },
+  {
+    "file": "001_北京市.xlsx",
+    "uploaded_sha256": "0745b1e9b3908d289d26ddc28bd6f6dec0663c0a85caca9b79228d2fabd3135e",
+    "historical_sha256": "0745b1e9b3908d289d26ddc28bd6f6dec0663c0a85caca9b79228d2fabd3135e"
+  },
+  {
+    "file": "092_淮北.xlsx",
+    "uploaded_sha256": "39ee67615f405cdc64dc64c090414a8438ed5beaaa92fd8b768ec0a3c29d1582",
+    "historical_sha256": "39ee67615f405cdc64dc64c090414a8438ed5beaaa92fd8b768ec0a3c29d1582"
+  },
+  {
+    "file": "198_茂名.xlsx",
+    "uploaded_sha256": "34ac9500f1f2ec9bb9cc2894889a0706199c0858222e8cdb93a40e0a49c5a762",
+    "historical_sha256": "34ac9500f1f2ec9bb9cc2894889a0706199c0858222e8cdb93a40e0a49c5a762"
+  },
+  {
+    "file": "282_玉林.xlsx",
+    "uploaded_sha256": "d7186742d5fb71400e39ac6ebd9f7cd1b2f66470b71197d292228cf655bbb570",
+    "historical_sha256": "d7186742d5fb71400e39ac6ebd9f7cd1b2f66470b71197d292228cf655bbb570"
+  },
+  {
+    "file": "189_汕尾.xlsx",
+    "uploaded_sha256": "25f35d3d312dfa410146c96447fad3467a78868330aca929b16c515b7b31896b",
+    "historical_sha256": "25f35d3d312dfa410146c96447fad3467a78868330aca929b16c515b7b31896b"
+  },
+  {
+    "file": "063_宿迁.xlsx",
+    "uploaded_sha256": "fbd4c945b0b612ef5265d11d92def479053eb5e75c6cbe81e425e598bc5644b4",
+    "historical_sha256": "fbd4c945b0b612ef5265d11d92def479053eb5e75c6cbe81e425e598bc5644b4"
+  },
+  {
+    "file": "135_青岛.xlsx",
+    "uploaded_sha256": "25724d454d25b73b692666edddd7597a7e94163a453fd74acb25600b4a09ba92",
+    "historical_sha256": "25724d454d25b73b692666edddd7597a7e94163a453fd74acb25600b4a09ba92"
+  },
+  {
+    "file": "181_东莞.xlsx",
+    "uploaded_sha256": "e90e058e30d2f3a9fa329d1d530327b9138c97047a975e7f72030cd7c4001ddb",
+    "historical_sha256": "e90e058e30d2f3a9fa329d1d530327b9138c97047a975e7f72030cd7c4001ddb"
+  },
+  {
+    "file": "146_济源.xlsx",
+    "uploaded_sha256": "987712202c0d30b18b8de23a6472be6088ca2b50aef99f9ec7351a805b30a0a1",
+    "historical_sha256": "987712202c0d30b18b8de23a6472be6088ca2b50aef99f9ec7351a805b30a0a1"
+  },
+  {
+    "file": "131_潍坊.xlsx",
+    "uploaded_sha256": "e94c6d27ff5599d59d2f07d502ce2f7b9e45aba09a2b38e0c43ad1053dddc1b5",
+    "historical_sha256": "e94c6d27ff5599d59d2f07d502ce2f7b9e45aba09a2b38e0c43ad1053dddc1b5"
+  },
+  {
+    "file": "142_平顶山.xlsx",
+    "uploaded_sha256": "dbb44f566fdffacc3d2e42e199504cfb2966c99a3a7e7346ae5690f3e73bb518",
+    "historical_sha256": "dbb44f566fdffacc3d2e42e199504cfb2966c99a3a7e7346ae5690f3e73bb518"
+  },
+  {
+    "file": "243_宝鸡.xlsx",
+    "uploaded_sha256": "081cca007275a596e7e4a8d16c99936a35ce94b8474cb87a9dd8001883eba5f3",
+    "historical_sha256": "081cca007275a596e7e4a8d16c99936a35ce94b8474cb87a9dd8001883eba5f3"
+  },
+  {
+    "file": "113_吉安.xlsx",
+    "uploaded_sha256": "868bfcd0147ea4ffefdc9b70d806300fefe770cd60faf44f042492a55298473b",
+    "historical_sha256": "868bfcd0147ea4ffefdc9b70d806300fefe770cd60faf44f042492a55298473b"
+  },
+  {
+    "file": "232_大理州.xlsx",
+    "uploaded_sha256": "74765ce7b4c929fc89871829c2055f81c000ef601061e03ea6a003f896a1157e",
+    "historical_sha256": "74765ce7b4c929fc89871829c2055f81c000ef601061e03ea6a003f896a1157e"
+  },
+  {
+    "file": "015_邯郸.xlsx",
+    "uploaded_sha256": "5dc0bfb87ff8030334b82ff52e590be18e01caff1638d2ea76de07fed1496bb0",
+    "historical_sha256": "5dc0bfb87ff8030334b82ff52e590be18e01caff1638d2ea76de07fed1496bb0"
+  },
+  {
+    "file": "240_咸阳.xlsx",
+    "uploaded_sha256": "dc6e30df69cf7246e87980c0d1319d26e1b8337afb3b556c25c6efd298a15b26",
+    "historical_sha256": "dc6e30df69cf7246e87980c0d1319d26e1b8337afb3b556c25c6efd298a15b26"
+  },
+  {
+    "file": "262_陇南.xlsx",
+    "uploaded_sha256": "9d256a915833ef65f405239611477200703711e55a62085fdd324a3911af87b1",
+    "historical_sha256": "9d256a915833ef65f405239611477200703711e55a62085fdd324a3911af87b1"
+  },
+  {
+    "file": "123_德州.xlsx",
+    "uploaded_sha256": "24736580d1d5d902ff1609b7eebbfb20e9849c9c4faeb5c1ea903a40f61c4c74",
+    "historical_sha256": "24736580d1d5d902ff1609b7eebbfb20e9849c9c4faeb5c1ea903a40f61c4c74"
+  },
+  {
+    "file": "100_黄山.xlsx",
+    "uploaded_sha256": "9f5b797853d5e289d611a59a99521895f4f4c096b8d68749292ef1ac42e9bdb5",
+    "historical_sha256": "9f5b797853d5e289d611a59a99521895f4f4c096b8d68749292ef1ac42e9bdb5"
+  },
+  {
+    "file": "103_厦门.xlsx",
+    "uploaded_sha256": "cc620cc0435426b4c96a194b5cd83c1a88cfef293d11c501d80868f80b42af99",
+    "historical_sha256": "cc620cc0435426b4c96a194b5cd83c1a88cfef293d11c501d80868f80b42af99"
+  },
+  {
+    "file": "148_濮阳.xlsx",
+    "uploaded_sha256": "9a68744d6037d75b3dc553027fa8c078c4b66df89ba2cc358a879cdfdd345b8f",
+    "historical_sha256": "9a68744d6037d75b3dc553027fa8c078c4b66df89ba2cc358a879cdfdd345b8f"
+  },
+  {
+    "file": "281_河池.xlsx",
+    "uploaded_sha256": "1b3921898d68a4bd2051d652b22143703426e69aa560b8ff4e62851f48e66ed4",
+    "historical_sha256": "1b3921898d68a4bd2051d652b22143703426e69aa560b8ff4e62851f48e66ed4"
+  },
+  {
+    "file": "116_新余.xlsx",
+    "uploaded_sha256": "f8915869b5fcca7ad4ad31c0b7281abb0edba3f926ae340c34d4addb490e9f27",
+    "historical_sha256": "f8915869b5fcca7ad4ad31c0b7281abb0edba3f926ae340c34d4addb490e9f27"
+  },
+  {
+    "file": "076_嘉兴.xlsx",
+    "uploaded_sha256": "c7b9d2acf3443d7ca00eec0954ed7937d30829ba23adedc2ff777bdbeedeb0d0",
+    "historical_sha256": "c7b9d2acf3443d7ca00eec0954ed7937d30829ba23adedc2ff777bdbeedeb0d0"
+  },
+  {
+    "file": "021_晋中.xlsx",
+    "uploaded_sha256": "e53d649165d9a3d5909fde4034bbc8aeda15c6a07b8cfc27e4363a80fbc442d0",
+    "historical_sha256": "e53d649165d9a3d5909fde4034bbc8aeda15c6a07b8cfc27e4363a80fbc442d0"
+  },
+  {
+    "file": "136_三门峡.xlsx",
+    "uploaded_sha256": "defe4aa85e811155b9400178287605f60885d825311d3f6b12144f83986628a6",
+    "historical_sha256": "defe4aa85e811155b9400178287605f60885d825311d3f6b12144f83986628a6"
+  },
+  {
+    "file": "094_滁州.xlsx",
+    "uploaded_sha256": "3e10d97ff0d96462b22b155e094fb7d3800f57bbafe7bbc9c696fc8a64f015c3",
+    "historical_sha256": "3e10d97ff0d96462b22b155e094fb7d3800f57bbafe7bbc9c696fc8a64f015c3"
+  },
+  {
+    "file": "137_信阳.xlsx",
+    "uploaded_sha256": "1e0db4431e5e5ca410b18b83464a88e5a262dd1b38b5212b48dd37524026fdc3",
+    "historical_sha256": "1e0db4431e5e5ca410b18b83464a88e5a262dd1b38b5212b48dd37524026fdc3"
+  },
+  {
+    "file": "235_昭通.xlsx",
+    "uploaded_sha256": "dc3afdccc21c05a34bedf91ada9a5ed1cc515f702117ad3917e97cb65bc46344",
+    "historical_sha256": "dc3afdccc21c05a34bedf91ada9a5ed1cc515f702117ad3917e97cb65bc46344"
+  },
+  {
+    "file": "126_泰安.xlsx",
+    "uploaded_sha256": "ce335c54e88cf712b6bce6b2c2e98feff2bf74ab0cab6cdb891381a51c501447",
+    "historical_sha256": "ce335c54e88cf712b6bce6b2c2e98feff2bf74ab0cab6cdb891381a51c501447"
+  },
+  {
+    "file": "204_琼海.xlsx",
+    "uploaded_sha256": "78b0b4fc49ce39014a3b6b5f3b2907834182aab862c7186c2e5266f6b19c8bb6",
+    "historical_sha256": "78b0b4fc49ce39014a3b6b5f3b2907834182aab862c7186c2e5266f6b19c8bb6"
+  },
+  {
+    "file": "115_抚州.xlsx",
+    "uploaded_sha256": "bd315bb83fb4b6c0548758bc2c3f7f78155e4e6f5cb2fa239e9ea25b60fba763",
+    "historical_sha256": "bd315bb83fb4b6c0548758bc2c3f7f78155e4e6f5cb2fa239e9ea25b60fba763"
+  },
+  {
+    "file": "165_随州.xlsx",
+    "uploaded_sha256": "e2d1f873b4c23eb2887ef941acd03d47a72d88b913fd97c8d14382f3f3de7945",
+    "historical_sha256": "e2d1f873b4c23eb2887ef941acd03d47a72d88b913fd97c8d14382f3f3de7945"
+  },
+  {
+    "file": "252_嘉峪关.xlsx",
+    "uploaded_sha256": "48376be3fc9722673b3828b299f995ceb78be631fc7390ee6f8fed7e503b2e37",
+    "historical_sha256": "48376be3fc9722673b3828b299f995ceb78be631fc7390ee6f8fed7e503b2e37"
+  },
+  {
+    "file": "084_金华.xlsx",
+    "uploaded_sha256": "0144a2f991b0d7547444f1dcc05f89fbde664d47f5a3122b1b75369e8c3fe091",
+    "historical_sha256": "0144a2f991b0d7547444f1dcc05f89fbde664d47f5a3122b1b75369e8c3fe091"
+  },
+  {
+    "file": "095_芜湖.xlsx",
+    "uploaded_sha256": "fd370b236ddffa10ab60fa1ff4f61608f4120a18568222135fa7fe8c5fa6a1bb",
+    "historical_sha256": "fd370b236ddffa10ab60fa1ff4f61608f4120a18568222135fa7fe8c5fa6a1bb"
+  },
+  {
+    "file": "040_鞍山.xlsx",
+    "uploaded_sha256": "c7358747490dcfa368056b2433acd1d1d7857a83ca57734b5bf57c67d2241afd",
+    "historical_sha256": "c7358747490dcfa368056b2433acd1d1d7857a83ca57734b5bf57c67d2241afd"
+  },
+  {
+    "file": "288_山南.xlsx",
+    "uploaded_sha256": "5f18f66fe953a3a9ca3708508586fe29fed63b8ef93f6a2149a3858c7003b85e",
+    "historical_sha256": "5f18f66fe953a3a9ca3708508586fe29fed63b8ef93f6a2149a3858c7003b85e"
+  },
+  {
+    "file": "098_阜阳.xlsx",
+    "uploaded_sha256": "bb12cb66629f2efab233b85750209706bfb6153101f6c9178e2b73a4e077e009",
+    "historical_sha256": "bb12cb66629f2efab233b85750209706bfb6153101f6c9178e2b73a4e077e009"
+  },
+  {
+    "file": "083_衢州.xlsx",
+    "uploaded_sha256": "5e387b2b32bafb7fd374bb736e37be96ac239ca9fd36cc6f00491d0ea3076db8",
+    "historical_sha256": "5e387b2b32bafb7fd374bb736e37be96ac239ca9fd36cc6f00491d0ea3076db8"
+  },
+  {
+    "file": "032_沈阳.xlsx",
+    "uploaded_sha256": "27402478269552d065b9d9e5c72ba6e0cb1a49fdf1876437a61618adc62bc1a9",
+    "historical_sha256": "27402478269552d065b9d9e5c72ba6e0cb1a49fdf1876437a61618adc62bc1a9"
+  },
+  {
+    "file": "219_资阳.xlsx",
+    "uploaded_sha256": "7fbcef764b3dffed7f1764dfca6b5107e8e59e7f23e923386a882884692d705d",
+    "historical_sha256": "7fbcef764b3dffed7f1764dfca6b5107e8e59e7f23e923386a882884692d705d"
+  },
+  {
+    "file": "101_三明.xlsx",
+    "uploaded_sha256": "9f867543b67327e1f9c366423b2ed7625f9257fb57bc9f52d1e99869ec335e13",
+    "historical_sha256": "9f867543b67327e1f9c366423b2ed7625f9257fb57bc9f52d1e99869ec335e13"
+  },
+  {
+    "file": "270_巴彦淖尔.xlsx",
+    "uploaded_sha256": "f1cbedcf5acccbcfbcbd50b9fdc1e2ad058d94a078296fb99273b8410d9cf6ea",
+    "historical_sha256": "f1cbedcf5acccbcfbcbd50b9fdc1e2ad058d94a078296fb99273b8410d9cf6ea"
+  },
+  {
+    "file": "130_滨州.xlsx",
+    "uploaded_sha256": "9e13c332f5923a35d965c38820e56c7ff4665dbd28ea8613b1b43d34a02050d4",
+    "historical_sha256": "9e13c332f5923a35d965c38820e56c7ff4665dbd28ea8613b1b43d34a02050d4"
+  },
+  {
+    "file": "003_天津市.xlsx",
+    "uploaded_sha256": "bd1da33799795008bb06a6bf43332ae7c7cae658405ea63374075b8fb561a4c1",
+    "historical_sha256": "bd1da33799795008bb06a6bf43332ae7c7cae658405ea63374075b8fb561a4c1"
+  },
+  {
+    "file": "089_宣城.xlsx",
+    "uploaded_sha256": "3d7dda5f39c4ef0279bc5fd1215357f4497d94861b09524db32f0db95e16990d",
+    "historical_sha256": "3d7dda5f39c4ef0279bc5fd1215357f4497d94861b09524db32f0db95e16990d"
+  },
+  {
+    "file": "255_平凉.xlsx",
+    "uploaded_sha256": "357476481df119fdc1e37e54de06f25fde7ec96c9f72b990c31594617ac5c077",
+    "historical_sha256": "357476481df119fdc1e37e54de06f25fde7ec96c9f72b990c31594617ac5c077"
+  },
+  {
+    "file": "231_保山.xlsx",
+    "uploaded_sha256": "182c7531da048cbddd4c5f12d0637d03b5880ee2a3a3fead6e4f5c8592a12d02",
+    "historical_sha256": "182c7531da048cbddd4c5f12d0637d03b5880ee2a3a3fead6e4f5c8592a12d02"
+  },
+  {
+    "file": "121_临沂.xlsx",
+    "uploaded_sha256": "9d93b4ea8174425797a01b437126759f31ec03c553c5ac42b693677ebdcc1494",
+    "historical_sha256": "9d93b4ea8174425797a01b437126759f31ec03c553c5ac42b693677ebdcc1494"
+  },
+  {
+    "file": "068_泰州.xlsx",
+    "uploaded_sha256": "0df3fea71ed0714e611e09a1f24456a6ae98c075bbfdbd5aa8861ea0e96d95ab",
+    "historical_sha256": "0df3fea71ed0714e611e09a1f24456a6ae98c075bbfdbd5aa8861ea0e96d95ab"
+  },
+  {
+    "file": "221_遂宁.xlsx",
+    "uploaded_sha256": "4b7dca06e98fda764a6ce667bd2263e84245658d5c475bf854cf0c3bb273cf67",
+    "historical_sha256": "4b7dca06e98fda764a6ce667bd2263e84245658d5c475bf854cf0c3bb273cf67"
+  },
+  {
+    "file": "264_玉树.xlsx",
+    "uploaded_sha256": "18c4fc1af13ca75a03056c4eaf4a801a530a46f350dca52f96da326be75dadf8",
+    "historical_sha256": "18c4fc1af13ca75a03056c4eaf4a801a530a46f350dca52f96da326be75dadf8"
+  },
+  {
+    "file": "007_廊坊.xlsx",
+    "uploaded_sha256": "909bb75ac7d3378f61beae9df262f31744bad1b1944ba46ed5edbafdd54ae095",
+    "historical_sha256": "909bb75ac7d3378f61beae9df262f31744bad1b1944ba46ed5edbafdd54ae095"
+  },
+  {
+    "file": "112_南昌.xlsx",
+    "uploaded_sha256": "e7263cab296690a8105823c112afbf2d16fd0f6fc171947b6f7b07d21ca520b3",
+    "historical_sha256": "e7263cab296690a8105823c112afbf2d16fd0f6fc171947b6f7b07d21ca520b3"
+  },
+  {
+    "file": "211_广安.xlsx",
+    "uploaded_sha256": "d52d73d5b67b40af23ae48bc1d9ac920e4a9eb39cdaaa875288a1688414fca78",
+    "historical_sha256": "d52d73d5b67b40af23ae48bc1d9ac920e4a9eb39cdaaa875288a1688414fca78"
+  },
+  {
+    "file": "191_河源.xlsx",
+    "uploaded_sha256": "07b08ad7817ef8727fc1c5740ea9e530bc7e44c0c814bcdff18512e766ca45c7",
+    "historical_sha256": "07b08ad7817ef8727fc1c5740ea9e530bc7e44c0c814bcdff18512e766ca45c7"
+  },
+  {
+    "file": "008_张家口.xlsx",
+    "uploaded_sha256": "fc867232517f7a9c66d5d92db5cfdb9e69fc1df466699349ece17eb0221bceb8",
+    "historical_sha256": "fc867232517f7a9c66d5d92db5cfdb9e69fc1df466699349ece17eb0221bceb8"
+  },
+  {
+    "file": "171_张家界.xlsx",
+    "uploaded_sha256": "c2f0acc3d06517febac6012012b26ce2267fa3c68a3118b88ad7d99ed6e67a8e",
+    "historical_sha256": "c2f0acc3d06517febac6012012b26ce2267fa3c68a3118b88ad7d99ed6e67a8e"
+  },
+  {
+    "file": "290_日喀则.xlsx",
+    "uploaded_sha256": "b95526c1f7be73a61af00878cf6a8aa5038241538490ac4ff163e73c9cb1ae65",
+    "historical_sha256": "b95526c1f7be73a61af00878cf6a8aa5038241538490ac4ff163e73c9cb1ae65"
+  },
+  {
+    "file": "036_辽阳.xlsx",
+    "uploaded_sha256": "e0320c9d517eddc4ee8ba568b77f2b3c9b003b11b58a1c1071cccdccd7b682b4",
+    "historical_sha256": "e0320c9d517eddc4ee8ba568b77f2b3c9b003b11b58a1c1071cccdccd7b682b4"
+  },
+  {
+    "file": "286_钦州.xlsx",
+    "uploaded_sha256": "25898f755005a5641201b5cf16ee0039ffd6f3cf17eb0213fcb59f5baf638b53",
+    "historical_sha256": "25898f755005a5641201b5cf16ee0039ffd6f3cf17eb0213fcb59f5baf638b53"
+  },
+  {
+    "file": "186_揭阳.xlsx",
+    "uploaded_sha256": "63a76f801e231402b232cb90cb4f403308c71953c6b6d9b1cd91b016db82dcab",
+    "historical_sha256": "63a76f801e231402b232cb90cb4f403308c71953c6b6d9b1cd91b016db82dcab"
+  },
+  {
+    "file": "049_七台河.xlsx",
+    "uploaded_sha256": "081d8757274e16f33770a7c8067bafc973bd7a0eca79cf552551f6b03f2e8ca5",
+    "historical_sha256": "081d8757274e16f33770a7c8067bafc973bd7a0eca79cf552551f6b03f2e8ca5"
+  },
+  {
+    "file": "277_来宾.xlsx",
+    "uploaded_sha256": "5fc4b633e628e9b94c22c4be2714c07274c5e857621114384936f120a0e3c236",
+    "historical_sha256": "5fc4b633e628e9b94c22c4be2714c07274c5e857621114384936f120a0e3c236"
+  },
+  {
+    "file": "185_惠州.xlsx",
+    "uploaded_sha256": "5f50948f41d60b8dea7c366189429754b2d2dc535824e981365324824dff1061",
+    "historical_sha256": "5f50948f41d60b8dea7c366189429754b2d2dc535824e981365324824dff1061"
+  },
+  {
+    "file": "193_清远.xlsx",
+    "uploaded_sha256": "f3f3fe1fe204f3ffb3ca571f759682ea561198c51ac3894f48181cba76161f18",
+    "historical_sha256": "f3f3fe1fe204f3ffb3ca571f759682ea561198c51ac3894f48181cba76161f18"
+  },
+  {
+    "file": "067_无锡.xlsx",
+    "uploaded_sha256": "7d137b980261f7f19b40862359522197316534ecb2a45d0a78ec7c45ef3b0485",
+    "historical_sha256": "7d137b980261f7f19b40862359522197316534ecb2a45d0a78ec7c45ef3b0485"
+  },
+  {
+    "file": "155_十堰.xlsx",
+    "uploaded_sha256": "802fbf330b1c216785416e0635e0fc6e3e92f38522a258a81bfc09de54c92794",
+    "historical_sha256": "802fbf330b1c216785416e0635e0fc6e3e92f38522a258a81bfc09de54c92794"
+  },
+  {
+    "file": "210_广元.xlsx",
+    "uploaded_sha256": "d5dfa6832f402a628ffb5bbd1b48dd45cdcb6abfc636273ebc5fe5e578a61c3d",
+    "historical_sha256": "d5dfa6832f402a628ffb5bbd1b48dd45cdcb6abfc636273ebc5fe5e578a61c3d"
+  },
+  {
+    "file": "299_乌鲁木齐.xlsx",
+    "uploaded_sha256": "81b4a9a4057e99cb773deaccbdc9a15136d6e7c29b31ad828974336acf103153",
+    "historical_sha256": "81b4a9a4057e99cb773deaccbdc9a15136d6e7c29b31ad828974336acf103153"
+  },
+  {
+    "file": "139_周口.xlsx",
+    "uploaded_sha256": "fc6736ed4ef63938b79b0fff58b2c91c0e02748f1684ab9c6f05ce5a884ab3f4",
+    "historical_sha256": "fc6736ed4ef63938b79b0fff58b2c91c0e02748f1684ab9c6f05ce5a884ab3f4"
+  },
+  {
+    "file": "070_盐城.xlsx",
+    "uploaded_sha256": "225985ab4750c3fbd75bf4ab14c0ec01ef161e6ef3c4dd427ac455576aa78f7f",
+    "historical_sha256": "225985ab4750c3fbd75bf4ab14c0ec01ef161e6ef3c4dd427ac455576aa78f7f"
+  },
+  {
+    "file": "289_拉萨.xlsx",
+    "uploaded_sha256": "0f32cf7dc0591397b25d1afaab66610092b4e243ae63e5778904a460a7e2875b",
+    "historical_sha256": "0f32cf7dc0591397b25d1afaab66610092b4e243ae63e5778904a460a7e2875b"
+  },
+  {
+    "file": "224_安顺.xlsx",
+    "uploaded_sha256": "8e2afe1e1f2fe94e158607ccf2ce80106bb79845c243e43cd5e04a924c1e252f",
+    "historical_sha256": "8e2afe1e1f2fe94e158607ccf2ce80106bb79845c243e43cd5e04a924c1e252f"
+  },
+  {
+    "file": "180_长沙.xlsx",
+    "uploaded_sha256": "f992c1c88cecd9e8870ddac896c6fba5f6fe3208cdfc25a43d212d4f753fe69a",
+    "historical_sha256": "f992c1c88cecd9e8870ddac896c6fba5f6fe3208cdfc25a43d212d4f753fe69a"
+  },
+  {
+    "file": "065_徐州.xlsx",
+    "uploaded_sha256": "c0d96707a43cb219d24cefea08b68b75c5879582da75d3995a0b5e1d735fbbf2",
+    "historical_sha256": "c0d96707a43cb219d24cefea08b68b75c5879582da75d3995a0b5e1d735fbbf2"
+  },
+  {
+    "file": "246_汉中.xlsx",
+    "uploaded_sha256": "355710fe530cdd4df794ebcd1596a429f5f394815d498ad5b779a681761e2dc2",
+    "historical_sha256": "355710fe530cdd4df794ebcd1596a429f5f394815d498ad5b779a681761e2dc2"
+  },
+  {
+    "file": "207_南充.xlsx",
+    "uploaded_sha256": "e0119cf8bcd753f59cb9d81bdfdf136bb88d2d4f182a1a0c078da986726b7a1b",
+    "historical_sha256": "e0119cf8bcd753f59cb9d81bdfdf136bb88d2d4f182a1a0c078da986726b7a1b"
+  },
+  {
+    "file": "303_阿克苏.xlsx",
+    "uploaded_sha256": "6299d1b2821cfd05f2c267c7cdf808634440b2f09a00528b8319636721cf5c3b",
+    "historical_sha256": "6299d1b2821cfd05f2c267c7cdf808634440b2f09a00528b8319636721cf5c3b"
+  },
+  {
+    "file": "169_岳阳.xlsx",
+    "uploaded_sha256": "715ad1dfc25039729f3604e121288e955f256c5ffdf30d3ee2451de7df739b40",
+    "historical_sha256": "715ad1dfc25039729f3604e121288e955f256c5ffdf30d3ee2451de7df739b40"
+  },
+  {
+    "file": "022_晋城.xlsx",
+    "uploaded_sha256": "bf8723753963b205ac9c701dcbaf6668cf6ced55bc02980939ae382f541abbce",
+    "historical_sha256": "bf8723753963b205ac9c701dcbaf6668cf6ced55bc02980939ae382f541abbce"
+  },
+  {
+    "file": "201_三亚.xlsx",
+    "uploaded_sha256": "4a8d613a734fa4d42b8e477b5f329c60165e40c3df7532854633f3334247b1fd",
+    "historical_sha256": "4a8d613a734fa4d42b8e477b5f329c60165e40c3df7532854633f3334247b1fd"
+  },
+  {
+    "file": "029_抚顺.xlsx",
+    "uploaded_sha256": "3229aa02130907b8580e27b458954e3f6ddfe744d0e1f1fed09058a623735773",
+    "historical_sha256": "3229aa02130907b8580e27b458954e3f6ddfe744d0e1f1fed09058a623735773"
+  },
+  {
+    "file": "012_秦皇岛.xlsx",
+    "uploaded_sha256": "5a681473a840d01af96d3b525f98a5e8086e1c46e529f165610656e2228dfb79",
+    "historical_sha256": "5a681473a840d01af96d3b525f98a5e8086e1c46e529f165610656e2228dfb79"
+  },
+  {
+    "file": "174_永州.xlsx",
+    "uploaded_sha256": "480372fd94f2a947ad4abe753f7fe08f5bf12370cf99a23530413456134119ce",
+    "historical_sha256": "480372fd94f2a947ad4abe753f7fe08f5bf12370cf99a23530413456134119ce"
+  },
+  {
+    "file": "091_池州.xlsx",
+    "uploaded_sha256": "bbb2b8857e3b7fc8ca68568326f6a86cb215fec69c1fd6d95e14266bd4eac6e1",
+    "historical_sha256": "bbb2b8857e3b7fc8ca68568326f6a86cb215fec69c1fd6d95e14266bd4eac6e1"
+  },
+  {
+    "file": "202_儋州.xlsx",
+    "uploaded_sha256": "c6915f4405214b25b4095d19dc586b88757d3f9e4d1c233df01354adb1b525a0",
+    "historical_sha256": "c6915f4405214b25b4095d19dc586b88757d3f9e4d1c233df01354adb1b525a0"
+  },
+  {
+    "file": "150_许昌.xlsx",
+    "uploaded_sha256": "05b9271ab315123e47a26f9c142b887a26f9af449e22988c8a0b7bc8216179fb",
+    "historical_sha256": "05b9271ab315123e47a26f9c142b887a26f9af449e22988c8a0b7bc8216179fb"
+  },
+  {
+    "file": "197_肇庆.xlsx",
+    "uploaded_sha256": "ec74dfe84512ddff73144808c64af48fdec68fef420411ad8ffd17a4866cd1aa",
+    "historical_sha256": "ec74dfe84512ddff73144808c64af48fdec68fef420411ad8ffd17a4866cd1aa"
+  },
+  {
+    "file": "209_巴中.xlsx",
+    "uploaded_sha256": "503bb71406ac3fd427039886984b8435966987b47144d1f3fecf260b47514510",
+    "historical_sha256": "503bb71406ac3fd427039886984b8435966987b47144d1f3fecf260b47514510"
+  },
+  {
+    "file": "071_苏州.xlsx",
+    "uploaded_sha256": "0cd9ec7a53e16f79a2fe0f07f42b2e8d071ceea0b64f97f4feb015323c19b8ff",
+    "historical_sha256": "0cd9ec7a53e16f79a2fe0f07f42b2e8d071ceea0b64f97f4feb015323c19b8ff"
+  }
+]

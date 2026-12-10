@@ -1,0 +1,9 @@
+{
+  "rows": 332088,
+  "columns": 16,
+  "numeric_match": true,
+  "missing_mask_match": true,
+  "comparison": "历史空气质量CSV",
+  "rtol": 1e-13,
+  "atol": 1e-10
+}

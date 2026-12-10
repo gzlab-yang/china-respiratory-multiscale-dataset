@@ -1,0 +1,18 @@
+[
+  {
+    "file": "001_北京市.xlsx",
+    "rows": 1094,
+    "columns": 53,
+    "values_types_and_missing_positions_match": true,
+    "gridlines": true,
+    "cell_borders": true
+  },
+  {
+    "file": "303_阿克苏.xlsx",
+    "rows": 1094,
+    "columns": 53,
+    "values_types_and_missing_positions_match": true,
+    "gridlines": true,
+    "cell_borders": true
+  }
+]
