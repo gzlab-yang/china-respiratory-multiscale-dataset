@@ -87,9 +87,9 @@ The companion code repository reproduces the 303 XLSX from
 
 ```bash
 # clone both repositories side by side
-git clone <code-repo-url> code-repo
-python -m pip install -r code-repo/requirements.txt
-cd code-repo
+git clone <code-repo-url>
+cd china-respiratory-multiscale-code
+python -m pip install -r requirements.txt
 python run_all.py
 ```
 
