@@ -2,6 +2,8 @@
 
 Version: `v1.0.0` (2026-12-10)
 
+[中文](README.zh-CN.md) | English
+
 This repository contains the derived dataset described in the data paper:
 
 - **303 city-level daily records**, 2020-01-03 to 2022-12-31, 53 columns, one XLSX per city;
