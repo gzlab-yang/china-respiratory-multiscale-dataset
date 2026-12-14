@@ -93,9 +93,12 @@ python run_all.py
 ```
 
 The code builds the 303 XLSX from the archived input snapshots in
-`reproduction_inputs/`. Raw data acquisition and the manual curation of the
-case series are outside the code repository; see the code repository's
-`UPSTREAM.md` for the exact boundary.
+`reproduction_inputs/`. `cases_snapshot.csv.gz` has 8 columns: the original 7
+plus a three-region `所属地域` (东部/中部/西部; 100/103/100). The published 303
+table's region column still comes from `model_snapshot.csv.gz`; the paper's
+four-region view is derived from `所属省份`. Raw data acquisition and the
+manual curation of the case series are outside the code repository; see the
+code repository's `UPSTREAM.md` for the exact boundary.
 
 ## Citation
 

@@ -1,0 +1,36 @@
+{
+  "created": "2026-12-10",
+  "cases_population": "由2026-11-01整合步骤的inputs_cache.pkl读取快照转出；不从成品反推",
+  "model": "由2026-10-30的model_cache.pkl转出；本次使用的非病例字段已与最终整合的303城值核对一致",
+  "registry": "由2026-11-01的jobs.json转出",
+  "files": [
+    {
+      "file": "population_snapshot.csv",
+      "sha256": "e737538732c91d703de7a3ef789958bf7c7c0699ee181ceb905ae6aa5e941e55",
+      "size_bytes": 126031
+    },
+    {
+      "file": "model_snapshot.csv.gz",
+      "sha256": "817fca1244d65d18e3bbfc5719c8fc2ccb0ddbc1e61187812d03b4516e8be477",
+      "size_bytes": 32855971
+    },
+    {
+      "file": "cases_snapshot.csv.gz",
+      "sha256": "ed018ea352967529827635401ee1cbe4d4c43095578828684974bb0d9de9f25a",
+      "size_bytes": 915070,
+      "source_csv_sha256": "04ea5f054698962101f07665628af33fc23f30b36f168a6a7be20db8c856f390",
+      "source_csv_size_bytes": 19298008,
+      "columns": 8,
+      "added_column": "所属地域",
+      "added_column_values": "东部/中部/西部（三区；100/103/100 个研究单元）",
+      "note": "原 7 列（省名、省编码、城市名、城市编码、城市累计确诊、每日新增病例、updateTime）逐值未变；新增列为三区，不是四区。"
+    },
+    {
+      "file": "city_registry.csv",
+      "sha256": "ec189f96f2927f28599b993aca410dba970c567bb8b56ccebe634b8a66efaf1d",
+      "size_bytes": 3383
+    }
+  ],
+  "updated": "2026-12-14",
+  "cases_update": "2026-12-11 V2 在 cases_snapshot 新增“所属地域”（东部/中部/西部三区；100/103/100 个研究单元）；原 7 列数值未变。"
+}
